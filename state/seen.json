@@ -1,5 +1,551 @@
 [
   {
+    "id": "https://www.nature.com/articles/d41586-026-03915-1",
+    "title": "A rare runaway pulsar hurtles away from home",
+    "link": "https://www.nature.com/articles/d41586-026-03915-1",
+    "authors": [],
+    "summary": "Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03915-1\">doi:10.1038/d41586-026-03915-1</a>A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
+    "source": "Nature",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-02726-8",
+    "title": "What the world’s biggest AI research conference reveals about the future of the field",
+    "link": "https://www.nature.com/articles/d41586-026-02726-8",
+    "authors": [
+      "Elizabeth Gibney"
+    ],
+    "summary": "Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-02726-8\">doi:10.1038/d41586-026-02726-8</a>As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.",
+    "source": "Nature",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03526-w",
+    "title": "The suns of Jupiter",
+    "link": "https://www.nature.com/articles/d41586-026-03526-w",
+    "authors": [
+      "J. L. Rifkin"
+    ],
+    "summary": "Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03526-w\">doi:10.1038/d41586-026-03526-w</a>Gas pressure.",
+    "source": "Nature",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80085-8",
+    "title": "Cryo-EM analysis of malignant hyperthermia RyR1 shows symmetry-breaking pore block by the 1,4-benzothiazepine S107",
+    "link": "https://www.nature.com/articles/s41467-026-80085-8",
+    "authors": [
+      "Yu Seby Chen",
+      "Maricela García-Castañeda",
+      "Rick B. Hu",
+      "Christine P. Diggle",
+      "Paul D. Allen",
+      "Filip Van Petegem"
+    ],
+    "summary": "Nature Communications, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80085-8\">doi:10.1038/s41467-026-80085-8</a>Mutations in the calcium channel RyR1 can cause malignant hyperthermia, a life-threatening reaction to anesthesia. Here, the authors uncover how a disease-causing mutation stabilizes the open state and how dantrolene and S107 modulate the channel through distinct mechanisms.",
+    "source": "Nature Communications",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79545-y",
+    "title": "First-order polarization process as an alternative to antiferroelectricity",
+    "link": "https://www.nature.com/articles/s41467-026-79545-y",
+    "authors": [
+      "Louis Bastogne",
+      "Lukas Korosec",
+      "Yuchuan Wang",
+      "Evgenios Stylianidis",
+      "Daniel G. Porter",
+      "Gareth Nisbet",
+      "Clémentine Thibault",
+      "Jean-Marc Triscone",
+      "Marios Hadjimichael",
+      "Philippe Ghosez"
+    ],
+    "summary": "Nature Communications, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79545-y\">doi:10.1038/s41467-026-79545-y</a>Using strained CaTiO3 films as proof of concept, the authors show that field-induced first-order polarization process in ferroelectrics with competing polar states is a valuable alternative to antiferroelectricity to achieve double-hysteresis loops.",
+    "source": "Nature Communications",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79731-y",
+    "title": "Beta decay of potassium-54 reveals the role of two-body currents in neutron-rich nuclei",
+    "link": "https://www.nature.com/articles/s41467-026-79731-y",
+    "authors": [
+      "Z. Y. Xu",
+      "R. Grzywacz",
+      "M. Heinz",
+      "T. Papenbrock",
+      "W.-J. Ong",
+      "J. M. Allmond",
+      "B. C. Rasco",
+      "K. P. Rykaczewski",
+      "H. Schatz",
+      "B. M. Sherrill",
+      "O. B. Tarasov",
+      "P. Gysbers",
+      "G. Hagen",
+      "P. Navrátil",
+      "S. Ajayi",
+      "H. Arora",
+      "A. D. Ayangeakaa",
+      "H. C. Berg",
+      "J. M. Berkman",
+      "D. L. Bleuel",
+      "K. Bosmpotinis",
+      "N. Braukman",
+      "M. P. Carpenter",
+      "G. Cerizza",
+      "A. Chester",
+      "J. M. Christie",
+      "I. Cox",
+      "H. L. Crawford",
+      "B. P. Crider",
+      "J. Davis",
+      "A. A. Doetsch",
+      "J. G. Duarte",
+      "A. Estrade",
+      "A. Fijałkowska",
+      "C. Frantzis",
+      "K. Fukushima",
+      "T. Gaballah",
+      "T. J. Gray",
+      "E. C. Good",
+      "K. Haak",
+      "S. Hanai",
+      "J. T. Harke",
+      "C. M. Harris",
+      "A. C. Hartley",
+      "M. Hausmann",
+      "K. Hermansen",
+      "D. E. M. Hoff",
+      "D. Hoskins III",
+      "J. Huffman",
+      "R. Jain",
+      "M. Karny",
+      "T. T. King",
+      "N. Kitamura",
+      "K. Kolos",
+      "E. Kwan",
+      "S. N. Liddick",
+      "B. Longfellow",
+      "R. S. Lubna",
+      "S. Lyons",
+      "M. Madurga",
+      "M. J. Mogannam",
+      "S. Neupane",
+      "T. H. Ogunbeku",
+      "G. Owens-Fryar",
+      "J. R. Palomino",
+      "M. Portillo",
+      "M. M. Rajabali",
+      "A. L. Richard",
+      "I. Richardson",
+      "E. K. Ronning",
+      "G. E. Rose",
+      "T. Ruland",
+      "N. D. Scielzo",
+      "D. P. Scriven",
+      "D. Seweryniak",
+      "K. Siegl",
+      "M. K. Smith",
+      "A. Spyrou",
+      "M. Stepaniuk",
+      "A. Sweet",
+      "V. Tripathi",
+      "A. Tsantiri",
+      "S. Uthayakumaar",
+      "W. B. Walters",
+      "S. Watters",
+      "M. Wolińska-Cichocka",
+      "R. Yokoyama"
+    ],
+    "summary": "Nature Communications, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79731-y\">doi:10.1038/s41467-026-79731-y</a>Despite its widespread use in nuclear structure studies and potential role in nucleosynthesis, nuclear β-decay of neutron rich nuclei is still not fully understood. Here, the authors report measurements of the Gamow-Teller β-decay of 54K at FRIB. These unveil the role of two-body currents in the Gamow-Teller transitions of exotic nuclei with large neutron excess.",
+    "source": "Nature Communications",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80228-x",
+    "title": "High-fidelity generalizable light-field reconstruction of biological dynamics with physics-informed meta neural representation",
+    "link": "https://www.nature.com/articles/s41467-026-80228-x",
+    "authors": [
+      "Chengqiang Yi",
+      "Jiahao Sun",
+      "Shiqi Mao",
+      "Minglu Sun",
+      "Yifan Ma",
+      "Sicen Wu",
+      "Mei Wu",
+      "Yuting Liu",
+      "Shangbang Gao",
+      "Meng Zhang",
+      "Yu-Hui Zhang",
+      "Zhaoqiang Wang",
+      "Tzung K. Hsiai",
+      "Peng Zou",
+      "Binbing Liu",
+      "Lanxin Zhu",
+      "Dongyu Li",
+      "Peng Fei"
+    ],
+    "summary": "Nature Communications, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80228-x\">doi:10.1038/s41467-026-80228-x</a>Light-field microscopy captures biological activity in 3D but has limited reconstruction quality. Here, the authors combine physics-informed neural representations and meta learning to improve reconstruction fidelity and accelerate dynamic image analysis without paired 3D training data.",
+    "source": "Nature Communications",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79844-4",
+    "title": "A pillar[5]arene-based unidirectional rotary molecular motor",
+    "link": "https://www.nature.com/articles/s41467-026-79844-4",
+    "authors": [
+      "Shi-Yu Guo",
+      "Haowen Chen",
+      "Tian-Jiao Han",
+      "Lihua Huang",
+      "Zhen-Yu Li",
+      "Xiao Xiao",
+      "Donghui Wei",
+      "Zhong-Wen Sun",
+      "Guang-Jian Mei"
+    ],
+    "summary": "Nature Communications, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79844-4\">doi:10.1038/s41467-026-79844-4</a>The design of molecules which can convert chemical energy into directional motion remains limited in architectural diversity. Here the authors report a unidirectional rotary molecular motor based on a pillar[5]arene scaffold that operates through an information ratchet mechanism.",
+    "source": "Nature Communications",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79453-1",
+    "title": "Genomic surveillance of Andes virus uncovers hidden diversity in Chile",
+    "link": "https://www.nature.com/articles/s41467-026-79453-1",
+    "authors": [
+      "Lissette Ulloa-Zepeda",
+      "Edyth Parker",
+      "Catalina Pavez",
+      "Kristian G. Andersen",
+      "Juan Ugalde",
+      "Denisse Alegría",
+      "Fernando Torres-Perez",
+      "R. Eduardo Palma",
+      "Marcela Ferres",
+      "Pablo Vial",
+      "Gregory J. Mertz",
+      "Cecilia Vial",
+      "Francisca Valdivieso",
+      "Analia Cuiza",
+      "Claudia Marco",
+      "Carolina Iturriaga",
+      "Juan Carlos Rivera",
+      "Ruth Perez",
+      "Constanza Martinez",
+      "Carolina Chahin",
+      "Mario Calvo Arellano",
+      "Carola Osorio",
+      "Rita Mansilla",
+      "Luis Scholz",
+      "Carmen Gloria Zamorano",
+      "Felipe Vargas"
+    ],
+    "summary": "Nature Communications, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79453-1\">doi:10.1038/s41467-026-79453-1</a>Here, the authors conduct a genomic surveillance of Andes virus in wild rodents and reveal previously unrecognized viral diversity and co-circulating lineages in Chile, highlighting the value of reservoir-based sequencing for tracking viral evolution and outbreak preparedness.",
+    "source": "Nature Communications",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-78789-y",
+    "title": "Model-guided discovery of bat coronaviruses and paramyxoviruses in contemporary natural history collections",
+    "link": "https://www.nature.com/articles/s41467-026-78789-y",
+    "authors": [
+      "Maya M. Juman",
+      "Molly M. McDonough",
+      "Adam W. Ferguson",
+      "Barbara A. Han",
+      "Frank Bapeamoni Andemwana",
+      "Bertin Murhabale Cisirika",
+      "Charles Kahindo",
+      "Luis M. P. Ceríaco",
+      "Steven M. Goodman",
+      "Bruce D. Patterson",
+      "Gregory F. Albery",
+      "Colin J. Carlson",
+      "Daniel J. Becker"
+    ],
+    "summary": "Nature Communications, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-78789-y\">doi:10.1038/s41467-026-78789-y</a>Bat tissue samples in a museum cryogenic collection were chosen for viral screening based on host predictions from machine learning models. Sequences were recovered from several species, including a SARS-related coronavirus and an orthoparamyxovirus.",
+    "source": "Nature Communications",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s43247-026-04247-8",
+    "title": "On-demand delivery of nanoheaters under electromagnetic field for enhanced thermal desorption of soil organic contaminants",
+    "link": "https://www.nature.com/articles/s43247-026-04247-8",
+    "authors": [
+      "Haowen Jiang",
+      "Xiuqiong Yang",
+      "Yongliang Guo",
+      "Zilong Jiang",
+      "Xinkai Wang",
+      "Kai Yu",
+      "Shenglian Luo"
+    ],
+    "summary": "Communications Earth &amp; Environment, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04247-8\">doi:10.1038/s43247-026-04247-8</a>Thermosensitive polymer-coated iron nanoparticles with programmed electromagnetic exposure reduced soil naphthalene with increased desorption to 39-47% compared to 5−16% for bare and conventionally polymer-coated iron nanoparticle controls, based on laboratory column experiments.",
+    "source": "Communications Earth & Environment",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s43247-026-04267-4",
+    "title": "Global patterns and climate-driven redistribution of solar-powered sacoglossan sea slugs",
+    "link": "https://www.nature.com/articles/s43247-026-04267-4",
+    "authors": [
+      "Xiaoyu Tang",
+      "Junmei Qu",
+      "Mammola Stefano",
+      "Jiahui Xu",
+      "Yaqi Wang",
+      "Hongwei Huang",
+      "Geng Qin",
+      "Jianping Yin",
+      "Qiang Lin",
+      "Zhixin Zhang"
+    ],
+    "summary": "Communications Earth &amp; Environment, Published online: 03 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04267-4\">doi:10.1038/s43247-026-04267-4</a>Solar-powered sacoglossan sea slugs exhibit the highest species richness in the Indo-Pacific and northern Australia but are projected to shift poleward and into deeper waters under future climate scenarios, according to global occurrence records analyzed using ensemble species distribution models.",
+    "source": "Communications Earth & Environment",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s43247-026-04239-8",
+    "title": "Low nitrous oxide production but high carbon dioxide fixation potential of comammox in greenhouse vegetable soils",
+    "link": "https://www.nature.com/articles/s43247-026-04239-8",
+    "authors": [
+      "Xiaomin Wang",
+      "Zongyang Han",
+      "Huake Tao",
+      "Linhao Liang",
+      "Jing Ma",
+      "Xiaoyuan Yan",
+      "Jun Shan"
+    ],
+    "summary": "Communications Earth &amp; Environment, Published online: 03 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04239-8\">doi:10.1038/s43247-026-04239-8</a>Autotrophic nitrifiers, particularly comammox, can act as dual agents coupling nitrification-derived nitrous oxide production with chemolithoautotrophic carbon dioxide fixation in greenhouse vegetable soils, based on isotopic tracer experiments with 12 soils along a 3800 km transect across China.",
+    "source": "Communications Earth & Environment",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s43247-026-04258-5",
+    "title": "European summer weather extremes lowered economic output and raised food prices",
+    "link": "https://www.nature.com/articles/s43247-026-04258-5",
+    "authors": [
+      "Sehrish Usman",
+      "Guzmán González-Torres Fernández",
+      "Maximilian Kotz",
+      "Friderike Kuik",
+      "Eliza Lis",
+      "Christiane Nickel",
+      "Miles Parker",
+      "Mathilde Vallat"
+    ],
+    "summary": "Communications Earth &amp; Environment, Published online: 03 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04258-5\">doi:10.1038/s43247-026-04258-5</a>Summer 2026 floods, droughts, and heatwaves are estimated to reduce economic output by 112 billion euros and raise euro area food prices by 0.3-0.8 percentage points, with impacts concentrated in France, Spain, Germany, and Italy according to a local-projections difference-in-differences model and weather data.",
+    "source": "Communications Earth & Environment",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2613736123?af=R",
+    "title": "Zinc isotopic similarity between the Earth and Moon: Implications for giant impact models",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2613736123?af=R",
+    "authors": [
+      "Josh WimpennyLars BorgJan RenderCorliss Kin I SioMatthew SanbornMagdalena HuyskensQing-Zhu Yinahttps://ror.org/041nk4h53Nuclear and Chemical Sciences Division, Lawrence Livermore National Laboratory, Livermore CA 94550bhttps://ror.org/03dbr7087Department of Earth Sciences, University of Toronto, Toronto, ON M5S 3B1, Canadachttps://ror.org/05rrcem69Department of Earth and Planetary Sciences, University of California, Davis, CA 95616dhttps://ror.org/01e41cf67Nuclear and Radiochemistry Group, Chemistry Division, Los Alamos National Laboratory, Los Alamos, NM 87545ehttps://ror.org/036dwbr90Geological Survey of Norway, PO Box 6315 Torgarden, 7491 Trondheim, Norway"
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. <br />SignificanceDifferences in the isotopic composition of Zn in rocks from the Moon and Earth were not primarily caused by the giant impact. Instead, they reflect secondary processes that occurred after the Moon’s formation. This includes the degassing and ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2633835123?af=R",
+    "title": "Cave deposits reveal an unprecedented July 2021 Henan flood in a 7,200-y context",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2633835123?af=R",
+    "authors": [
+      "Liangcheng TanXiang MiJianghu LanAshish Sinhaahttps://ror.org/034t30j35State Key Laboratory of Loess Science, Institute of Earth Environment, Chinese Academy of Sciences, Xi’an 710061, Chinabhttps://ror.org/05qbk4x57College of Earth and Planetary Sciences, University of Chinese Academy of Sciences, Beijing 100049, ChinacDepartment of Earth Science and Geography, California State University Dominguez Hills, Carson, CA 90747"
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. <br />The July 2021 Henan rainstorm produced one of the most severe flood disasters observed in central China during the instrumental era. Whether such an extreme event is exceptional over millennial timescales, however, remains difficult to assess from ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006771",
+    "title": "On the quieting of glaciohydraulic tremor",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006771?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 February 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 699Author(s): Małgorzata Chmiel, Nicoletta Caldera, Florent Gimbert, Gerrit Olivier, Alberto Guadagnini, Dominik Gräff, Manuela Köpfli, Mauro A. Werder, Fabian Walter",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006837",
+    "title": "Glacier hydrology informed ocean circulation enhances channelised basal melting beneath the Petermann Ice Shelf, Northwest Greenland",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006837?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 February 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 699Author(s): Abhay Prakash, Ankit Pramanik, Nina Kirchner",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006953",
+    "title": "Wake-mediated upstream sediment transfer in double-barchan interaction",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006953?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 February 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 699Author(s): Nan He, Yang Zhang, Mengdi Yan, Bin Yang, Xin Gao, Andreas C.W. Baas, Dominic T. Robson, Yuanwei Lin",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006916",
+    "title": "Editorial Board",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006916?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: January 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 698Author(s):",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125548",
+    "title": "Anthropogenic Aerosols Modulate Pre‐Monsoon Extreme Heat in South Asia",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125548?af=R",
+    "authors": [
+      "Yue Meng, \nTom Matthews, \nHassaan F. Khan"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125422",
+    "title": "Mass Loss From the Greenland Ice Sheet in Response to Ice Shelf Collapse",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125422?af=R",
+    "authors": [
+      "Joanna Zanker, \nJan De Rydt"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124841",
+    "title": "Measuring Tropospheric Gravity Waves Over Stratocumulus Cloud Decks",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124841?af=R",
+    "authors": [
+      "M. Ratynski, \nB. Mapes"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GC013322",
+    "title": "Tracking Thermo‐Temporal Stability of Single‐Domain and Vortex‐State Magnetite (Fe3O4) Particles Using Micromagnetic Modeling",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GC013322?af=R",
+    "authors": [
+      "U. D. Bellon, \nW. Williams, \nL. Nagy, \nA. R. Muxworthy"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2025GC012802",
+    "title": "A Method for Measuring and Analyzing Four‐Dimensional Flow Fields in Viscous Rayleigh‐Bénard Convection",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GC012802?af=R",
+    "authors": [
+      "Xiyuan Bao, \nCarolina Lithgow‐Bertelloni"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB035641",
+    "title": "Asymmetric Trans‐Crustal Magmatic‐Hydrothermal System Imaged With Magnetotellurics: Ubinas Volcano, Southern Peru",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB035641?af=R",
+    "authors": [
+      "Jose‐Luis Torres, \nSvetlana Byrdina, \nHernando Tavera, \nStéphane Garambois, \nYanet Antayhua, \nGonzalo Romero‐Beltran, \nMarco Milla, \nVolker Rath, \nAudrey Taillefer, \nAlain Burgisser, \nRosa Anccasi, \nYovana Alvarez, \nLi‐Yu Kan, \nMarco Rivera, \nBeto Ccallata, \nAdolfo Inza"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034975",
+    "title": "Cross‐Station Hypocentral Tracking of Tectonic Tremor Wavefields",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034975?af=R",
+    "authors": [
+      "Michael Bostock, \nCharles Sammis, \nNicolas Perez Estay"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2025JB033599",
+    "title": "Revealing the Oceanic‐to‐Continental Transition Beneath the Sunda–Banda Arc Using Finite‐Frequency P‐Wave Tomography",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JB033599?af=R",
+    "authors": [
+      "Angga Setiyo Prayogo, \nLiang Zhao, \nSupriyanto Rohadi, \nYuantong Mao, \nXiaobing Xu, \nLei Yang, \nXin Wang, \nRahmat Triyono, \nNelly Florida Riama, \nDina Asmaul Chusniyah, \nHuaiyu Yuan"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/gsabulletin/article/doi/10.1130/B39097.1/800735/Spatiotemporal-evolution-of-temperature-and-water",
+    "title": "Spatiotemporal evolution of temperature and water content as an indicator of slab tearing: An example in South China",
+    "link": "https://pubs.geoscienceworld.org/gsa/gsabulletin/article/doi/10.1130/B39097.1/800735/Spatiotemporal-evolution-of-temperature-and-water",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\">Slab tearing in modern tectonic settings is well-documented through geophysical and geochemical anomalies. However, identifying ancient slab tearing remains challenging due to the scarcity of direct geophysical data and the ambiguity in interpreting geochemical signatures. In this study, we present zircon U-Pb geochronological data, Ti-in-zircon thermometry, and phase equilibria modeling for the high/ultrahigh-temperature (HT/UHT) Darongshan-Shiwandashan granitoid belt in South China. Our data reveal a northwestward younging trend in magmatism, accompanied by systematic changes in physicochemical conditions. The southeastern Darongshan pluton (255–249 Ma) crystallized at HT (~850 °C) with elevated water content (3.0–4.5 wt%). The subsequent central Jiuzhou pluton (253.9–247.8 Ma) is characterized by UHT (~950 °C) and low water content (0.2–0.7 wt%). The final northwestern Taima pluton (248.3–246.7 Ma) records relatively lower temperatures (~900 °C) and slightly higher water content (0.2–1.0 wt%). This roughly symmetrical temperature-water distribution and northwest-younging trend indicate a Paleo-Tethyan slab tearing event. The Jiuzhou pluton, situated above the tearing center, was predominantly influenced by the anhydrous, UHT asthenospheric inputs. In contrast, the flanking Darongshan and Taima plutons were affected by hydrated, cooler slab-metasomatized mantle. We propose that slab-tearing-induced mafic magmas with diagnostic heat flow and volatile signatures can effectively transfer these anomalous signals into the overlying granitic magma chambers. Deciphering the temperature-water spatiotemporal variations of granitic rocks thus allows reconstruction of slab-tearing events, especially in cases of ancient tearing without geophysical data or in regions where anomalous basaltic rocks are absent.</span>",
+    "source": "GSA Bulletin Advance Access",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/gsabulletin/article/doi/10.1130/B39540.1/800734/Early-Devonian-plant-traces-from-South-China",
+    "title": "Early Devonian plant traces from South China reveal resilience to recurrent flooding during vascular plant terrestrialization",
+    "link": "https://pubs.geoscienceworld.org/gsa/gsabulletin/article/doi/10.1130/B39540.1/800734/Early-Devonian-plant-traces-from-South-China",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\">Following their initial colonization of land during the Early Paleozoic, vascular plants reached their first diversity peak in the Early Devonian, a radiation attributed to increasing physiological complexity in plants and evolving environmental conditions. Plant traces from rhizomes or roots provide direct evidence of plant-soil interactions in early terrestrial ecosystems and offer insights into the survival strategies of these terrestrial pioneers. This study describes two types of plant traces with contrasting preservation styles from the Lower Devonian of South China. Both types of traces occur in a new formation of limited geographic extent that we describe here: the Makou Formation, between the underlying Ludlow–Pridoli Xiaoxi Formation and the overlying Frasnian Wutung Formation in eastern Hubei Province. One type occurs in paleosols and resembles previously described Early Devonian plant trace fossils from other localities globally; the other is preserved in interbedded sandstone and siltstone/muddy siltstone. Both formed through progressive sediment burial during plant growth, but in the latter, horizontally oriented traces reflecting growth patterns show a strong preference for finer-grained lithologies. Multiple lines of evidence indicate that the producers experienced recurrent burial by flood-related sedimentation, with rapid regrowth during inter-flood intervals. This case provides a snapshot of vascular plant survival in the Early Devonian, demonstrating that early vascular plants possessed considerable resilience and had already evolved strategies to cope with hydrological disturbance during the early stage of terrestrialization. Such capabilities likely facilitated their expansion and diversification in terrestrial environments.</span>",
+    "source": "GSA Bulletin Advance Access",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/gsabulletin/article/doi/10.1130/B39310.1/800733/Detrital-zircon-evidence-from-the-Simao-Basin",
+    "title": "Detrital zircon evidence from the Simao Basin: Implications for Cretaceous paleodrainage evolution in the southeastern Tibetan Plateau",
+    "link": "https://pubs.geoscienceworld.org/gsa/gsabulletin/article/doi/10.1130/B39310.1/800733/Detrital-zircon-evidence-from-the-Simao-Basin",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\">The Cretaceous paleodrainage evolution of the southeastern Tibetan Plateau (SETP) remains contentious, largely due to insufficient chronological constraints. This study presents 1121 detrital zircon U-Pb ages obtained from a magnetostratigraphically dated sedimentary sequence (the Jiangcheng section) in the Simao Basin, which spans ca. 141.5–71 Ma. Our data reveal pronounced stratigraphic variations in the detrital zircon age spectra. Samples from the upper Bazhulu (BZL), Jingxing (JX), and Mangang (MG) formations show clusters at 2600–2400 Ma, 1950–1750 Ma, 1000–750 Ma, 490–400 Ma, and 300–200 Ma. A significant shift is observed within the middle–lower Mengyejing (MYJ) Formation, marked by the weakening of ancient peaks (2600–2400 Ma and 1950–1750 Ma) and the dominance of younger signatures (1000–750 Ma, 490–400 Ma, and 300–200 Ma). These major peaks persisted into the upper MYJ Formation, but with a weakened 1000–750 Ma signal, a resurgence of older peaks, and a notable increase in 150–80 Ma zircon content. Based on an integrated analysis of new and published zircon provenance data, we reconstructed a three-stage Cretaceous paleodrainage evolution history for the SETP. Stage I (ca. 141–109 Ma): a transcontinental drainage system linked the Songpan–Ganzi Terrane, Sichuan Basin, and Qiangtang Terrane to the Paleo-Pacific Ocean via the Simao and Khorat basins under relatively humid conditions. Stage II (ca. 109–90 Ma): the Simao Basin evolved into a proximal-sourced saline lacustrine depocenter, while a throughgoing but significantly weakened fluvial system persisted eastward, connecting the Songpan–Ganzi Terrane and Sichuan Basin to the Khorat Basin amid widespread aridification. Stage III (ca. 90–71 Ma): a Stage I–type transcontinental drainage was reestablished and moderately expanded in extent, despite subdued fluvial activity under a persistently arid climate. Overall, the Simao Basin provenance signatures, supported by systematic maximum depositional age offsets and zircon morphological analyses, reflect Cretaceous transcontinental drainage evolution from establishment, through contraction, to eventual partial recovery with modest expansion. These provenance shifts are not artifacts of hydraulic sorting or sampling bias. Our results provide a refined model for Cretaceous paleodrainage reorganization in the SETP, revealing a dynamic shift in the relative dominance of tectonics and climate and underscoring the complex coupling of deep-Earth processes and surface climates in shaping the region’s drainage architecture.</span>",
+    "source": "GSA Bulletin Advance Access",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/s41586-026-11476-6",
     "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
     "link": "https://www.nature.com/articles/s41586-026-11476-6",
