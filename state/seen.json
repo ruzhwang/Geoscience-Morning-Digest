@@ -1,5 +1,415 @@
 [
   {
+    "id": "https://www.nature.com/articles/d41586-026-03994-0",
+    "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+    "link": "https://www.nature.com/articles/d41586-026-03994-0",
+    "authors": [
+      "Davide Castelvecchi"
+    ],
+    "summary": "Nature, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03994-0\">doi:10.1038/d41586-026-03994-0</a>OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
+    "source": "Nature",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79915-6",
+    "title": "Closed-to-open-shell molecular sensing enables highly selective detection of chemical warfare agents",
+    "link": "https://www.nature.com/articles/s41467-026-79915-6",
+    "authors": [
+      "Yunhui Meng",
+      "Shuqi Zou",
+      "Mingyang Wu",
+      "Xiaobai Li",
+      "Kun Song",
+      "Lijia Zhang",
+      "Yuling Yang",
+      "Alim Abdurahman",
+      "Hongwei Ma",
+      "Geyu Lu"
+    ],
+    "summary": "Nature Communications, Published online: 06 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79915-6\">doi:10.1038/s41467-026-79915-6</a>Detecting chemical warfare agents is critical for public safety, though it is challenging to detect agents with fluorescent mechanisms. Here the authors design a dithienylethene derivative for fluorescent and colorimetric detection of chemical warfare agent simulants.",
+    "source": "Nature Communications",
+    "date": "2026-12-06",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79888-6",
+    "title": "Computational vibrational spectroscopy identifies the bond asymmetry in hexagonal diamond",
+    "link": "https://www.nature.com/articles/s41467-026-79888-6",
+    "authors": [
+      "Li Zhu"
+    ],
+    "summary": "Nature Communications, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79888-6\">doi:10.1038/s41467-026-79888-6</a>The bond lengths in hexagonal diamond have been disputed. Here the author uses first-principles lattice dynamics to show that its Raman spectrum gauges the axial bond, and inverting published spectra finds it is 24 mÅ longer than the basal bond.",
+    "source": "Nature Communications",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79948-x",
+    "title": "Neuronal coupling of CG and non-CG DNA methylation is an evolutionarily conserved mechanism linking aging, development, and synaptic function",
+    "link": "https://www.nature.com/articles/s41467-026-79948-x",
+    "authors": [
+      "Alejandro González-Ramón",
+      "Matthew A. Kocher",
+      "Raúl F. Pérez",
+      "Agustín F. Fernández",
+      "Mario F. Fraga",
+      "Jose V. Sanchez-Mut"
+    ],
+    "summary": "Nature Communications, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79948-x\">doi:10.1038/s41467-026-79948-x</a>Aging is associated with widespread epigenetic changes in the brain, but the mechanisms underlying these changes remain unclear. Here, the authors identify an evolutionarily conserved coupling between CG and non‑CG DNA methylation that strengthens with age and is linked to opposing patterns of gene expression in developmental and neuronal pathways.",
+    "source": "Nature Communications",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79950-3",
+    "title": "Metasurface-empowered polarization LiDAR for multi-dimensional perception",
+    "link": "https://www.nature.com/articles/s41467-026-79950-3",
+    "authors": [
+      "Jitao Ji",
+      "Junyi Wang",
+      "Chengting Shen",
+      "Chen Wang",
+      "Zhizhang Wang",
+      "Xueyun Li",
+      "Jiacheng Sun",
+      "Zhenxing Sun",
+      "Kelan Chen",
+      "Xian Long",
+      "Yuxin Ma",
+      "Xiangfei Chen",
+      "Weiji He",
+      "Shining Zhu",
+      "Tao Li"
+    ],
+    "summary": "Nature Communications, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79950-3\">doi:10.1038/s41467-026-79950-3</a>A metasurface-integrated polarization FMCW LiDAR simultaneously measures distance, velocity, and full-Stokes polarization information, enabling multidimensional perception and distinguishing real objects from virtual images.",
+    "source": "Nature Communications",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79748-3",
+    "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
+    "link": "https://www.nature.com/articles/s41467-026-79748-3",
+    "authors": [
+      "Xu Chen",
+      "Yuxin Wu",
+      "Tingting Xie",
+      "Yuchuan Guo",
+      "Yanquan Lv",
+      "Anant Madabhushi",
+      "Xiujuan Lei",
+      "Zaiyi Liu",
+      "Peng Gao",
+      "Cheng Lu"
+    ],
+    "summary": "Nature Communications, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79748-3\">doi:10.1038/s41467-026-79748-3</a>The current artificial intelligence (AI) assisted breast cancer (BCa) diagnosis lack adequate validation for practical clinical implementation. In here, the authors show that BCa Computer-aided Diagnosis (BCaCAD) System could improve diagnostic performance and reduce misdiagnosis in patients with BCa.",
+    "source": "Nature Communications",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80486-9",
+    "title": "Raw lacquer-derived sustainable interface enables stable Zn negative electrode for high-rate and low-temperature Zn-ion batteries",
+    "link": "https://www.nature.com/articles/s41467-026-80486-9",
+    "authors": [
+      "Fan Bu",
+      "Ting Zhang",
+      "Wenbo Zhao",
+      "Yong Gao",
+      "Qiwen Wu",
+      "Jipeng Chen",
+      "Jingzhu Chen",
+      "Ru Shen",
+      "Cao Guan"
+    ],
+    "summary": "Nature Communications, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80486-9\">doi:10.1038/s41467-026-80486-9</a>Low-temperature Zn-ion batteries are limited by corrosion and uneven Zn deposition. Here, authors develop a raw lacquer-derived interface that implements a molecular sieving effect, enabling stable and high-rate Zn-ion battery operation at −50 °C.",
+    "source": "Nature Communications",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80175-7",
+    "title": "Heterogeneous oxygen intermediate coupling mechanism enables long-term seawater electrolysis",
+    "link": "https://www.nature.com/articles/s41467-026-80175-7",
+    "authors": [
+      "Li Shao",
+      "Qitong Ye",
+      "Tongzhou Wang",
+      "Xiaokun Sheng",
+      "Yipu Liu",
+      "Lei Shi",
+      "Jihong Li",
+      "Xiaopeng Han",
+      "Yida Deng"
+    ],
+    "summary": "Nature Communications, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80175-7\">doi:10.1038/s41467-026-80175-7</a>Seawater electrolysis is limited by slow oxygen evolution and chloride corrosion. Here, the authors report a spin-state engineering strategy in cobalt oxides that suppresses chloride adsorption, enabling efficient and durable seawater electrolysis.",
+    "source": "Nature Communications",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79842-6",
+    "title": "Nanostructured indium tin oxide interfacial contact layers for enhanced light harvesting and carrier transport in all-perovskite tandems",
+    "link": "https://www.nature.com/articles/s41467-026-79842-6",
+    "authors": [
+      "Shun Zhou",
+      "Dexin Pu",
+      "Ze Zhang",
+      "Shining Zhang",
+      "Kexin Ming",
+      "Guang Li",
+      "Weiqing Chen",
+      "Wei Ai",
+      "Qingxian Lin",
+      "Hongyi Fang",
+      "Yinghao Xu",
+      "Kailian Dong",
+      "Hongsen Cui",
+      "Shuxin Wang",
+      "Jiahao Wang",
+      "Yingying Xu",
+      "Fang Yao",
+      "Zhenhua Yu",
+      "Zhe Kong",
+      "Guojia Fang",
+      "Weijun Ke"
+    ],
+    "summary": "Nature Communications, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79842-6\">doi:10.1038/s41467-026-79842-6</a>Tin–lead perovskite solar cells require thick absorbers but face limited charge transport and unstable interfaces. Zhou et al. develop nanostructured indium tin oxide contact layers, enabling efficient, stable single-junction and tandem solar cells.",
+    "source": "Nature Communications",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s43247-026-04254-9",
+    "title": "Synergistic coastal flood protection by coral reefs and mangroves",
+    "link": "https://www.nature.com/articles/s43247-026-04254-9",
+    "authors": [
+      "Kees Nederhoff",
+      "Karen M. Thorne",
+      "Kevin J. Buffington",
+      "Ken W. Krauss",
+      "Mike W. Beck",
+      "Curt D. Storlazzi"
+    ],
+    "summary": "Communications Earth &amp; Environment, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04254-9\">doi:10.1038/s43247-026-04254-9</a>Coral reefs and mangroves synergistically reduce coastal flooding and protect more land together than either habitat alone, but these benefits decline with sea-level rise, according to process-based modeling of storms and sea-level scenarios at two U.S. Virgin Islands sites.",
+    "source": "Communications Earth & Environment",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s43247-026-04264-7",
+    "title": "Ecosystem carbon mapping reduces global land use change flux estimates",
+    "link": "https://www.nature.com/articles/s43247-026-04264-7",
+    "authors": [
+      "Raphael Ganzenmüller",
+      "Wolfgang A. Obermeier",
+      "Julia Pongratz"
+    ],
+    "summary": "Communications Earth &amp; Environment, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04264-7\">doi:10.1038/s43247-026-04264-7</a>Spatially explicit carbon maps reveal that global land-use change carbon flux estimates were 4–14% lower during 1960–2023 than estimates using default carbon values, and regional differences exceeded 20% in over one-third of IPCC regions, according to machine learning, semi-empirical carbon data, and dynamic global vegetation model simulations.",
+    "source": "Communications Earth & Environment",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2614874123?af=R",
+    "title": "Contrasting skewness and fattening of meander bends in alluvial and bedrock rivers: A wavelet-based analysis",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2614874123?af=R",
+    "authors": [
+      "Muhammad AsgharTakuya InoueGary Parkerahttps://ror.org/03t78wx29Graduate School of Advanced Science and Engineering, Civil and Environmental Engineering Program, Hiroshima University, Higashi-Hiroshima, Hiroshima 739-8527, Japanbhttps://ror.org/046fm7598Graduate School of Science and Technology, Civil and Environmental Engineering Program, Gunma University, Kiryu, Gunma 376-8515, Japanchttps://ror.org/047426m28Department of Civil and Environmental Engineering, University of Illinois, Urbana, IL 61801"
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. <br />SignificanceMeandering rivers are commonly understood as self-organizing systems in which channel curvature drives secondary flow, concentrates shear stress along outer banks, and promotes lateral migration in sediment-rich floodplains. However, sinuous ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006412",
+    "title": "Hydrodynamic outflows from the proto-lunar disk and the origin of the Earth-Moon volatile dichotomy",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006412?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 February 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 699Author(s): Kaveh Pahlevan, Andrew N. Youdin, Paolo A. Sossi",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-06",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006850",
+    "title": "Millennial-scale observations of sulfur cycling: New model for microbialite formation after the latest Permian extinction",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006850?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 February 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 699Author(s): Zijie Zheng, Pieter T. Visscher, Yuangeng Huang, Xueqian Feng, Qian Fang, Ziheng Li, Chenyi Tu, Xincheng Qiu, Danna Liu, Zhong-Qiang Chen",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-06",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006485",
+    "title": "Variations in climate and redox conditions across the Sinemurian–Pliensbachian boundary event (Early Jurassic) in marine and continental settings",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006485?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 February 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 699Author(s): Hang Jiang, Marco Franceschi, Robert J. Newton, Zhong Han, Lorenzo Bonini, Zhiqiang Shi, Xin Jin",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-06",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125941",
+    "title": "Modulation of Electron Cyclotron Harmonic Waves by a Magnetic Field Enhancement via Propagation Effects: MMS Observations",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125941?af=R",
+    "authors": [
+      "Xu Liu, \nLunjin Chen"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124662",
+    "title": "Layered or Interconnected? In Situ Imaging of Serpentine Topology in Deformed Synthetic Peridotites",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124662?af=R",
+    "authors": [
+      "Tommaso Mandolini, \nNadège Hilairet, \nJulien Chantel, \nSébastien Merkel, \nYann Le Godec, \nMarcel Thielmann, \nNicolas Guignot, \nAndrew King"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL127136",
+    "title": "First Observations of Electrostatic Ion Cyclotron Waves in Earth's Inner Magnetosphere",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127136?af=R",
+    "authors": [
+      "Yingying Zhao, \nHui Zhu, \nZhijie Qin, \nHuicong Chen, \nZhenghao She"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126485",
+    "title": "Satellite Cloud Droplet Number Concentration Retrievals Refined by Machine Learning and In Situ Aircraft Data",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126485?af=R",
+    "authors": [
+      "Min Han, \nJiming Li, \nJiayi Li, \nYang Wang, \nXinyi Zeng"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124304",
+    "title": "Wave Breaking Probability in Directional Seas",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124304?af=R",
+    "authors": [
+      "James N. Steer, \nTon S. van den Bremer, \nThomas A. A. Adcock, \nSamuel Draycott, \nFrédéric Dias, \nYaokun Zheng, \nZhiliang Lin, \nWenhua Zhao, \nMark L. McAllister"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124572",
+    "title": "Neptune's Changing Bond Albedo and Radiant Energy Budget Over Seven Decades (1950–2024)",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124572?af=R",
+    "authors": [
+      "Xinyue Wang, \nLiming Li, \nXun Jiang, \nCheng Li, \nPatrick M. Fry, \nXi Zhang, \nMichael T. Roman, \nJiheng Hu, \nAgustin Sánchez‐Lavega, \nAmy A. Simon, \nDaniel D. Wenkert, \nRobert A. West, \nIsabel Li, \nEnyang Jiang, \nAbhinav Uppalapati"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126183",
+    "title": "Pathways of Dense Overflow Water From the Greenland Sea to Denmark Strait",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126183?af=R",
+    "authors": [
+      "Kjetil Våge, \nStefanie Semper, \nLisbeth Håvik, \nAilin Brakstad, \nAnna‐Marie Strehl, \nRobert S. Pickart, \nJie Huang, \nPeigen Lin, \nJakob Dörr, \nXabier Davila, \nEmil Jeansson"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL122632",
+    "title": "A Global Analysis of Climate‐Driven Reversal Risks in Forests",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122632?af=R",
+    "authors": [
+      "Chao Wu, \nMichael L. Goulden, \nJames T. Randerson, \nAnna T. Trugman, \nJonathan A. Wang, \nLinqing Yang, \nNezha Acil, \nSusan C. Cook‐Patton, \nDanny Cullenward, \nSteven J. Davis, \nChristopher A. Williams, \nWilliam R. L. Anderegg"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GC013259",
+    "title": "Morphology, Interactions, and Evolution of Laminar Thermal Plumes Revealed by Time‐Resolved Volumetric Velocity Measurements and Analysis: Application to Earth's Mantle",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GC013259?af=R",
+    "authors": [
+      "Xiyuan Bao, \nCarolina Lithgow‐Bertelloni"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB033847",
+    "title": "Linear and Nonlinear Stability of Rate‐and‐State Faults",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB033847?af=R",
+    "authors": [
+      "Robert C. Viesca, \nDmitry I. Garagash"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB035300",
+    "title": "Variations in Stress and Strain of Macroscopic Fractures During Wetting",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB035300?af=R",
+    "authors": [
+      "Ying Li, \nKerry Leith, \nPaul A. Selvadurai, \nRui Wu, \nMatthew A. Perras, \nZirui Niu, \nGuowei Ma, \nSimon Loew"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2025TC009091",
+    "title": "Active Geologic Structures Associated With the Olympic‐Wallowa Lineament, Central Washington State, USA",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025TC009091?af=R",
+    "authors": [
+      "Brian L. Sherrod, \nRichard J. Blakely, \nElizabeth A. Barnett, \nThomas L. Pratt, \nWilliam J. Stephenson, \nJackson K. Odum, \nCraig S. Weaver"
+    ],
+    "summary": "Tectonics, Volume 45, Issue 12, December 2026.",
+    "source": "Wiley: Tectonics: Table of Contents",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026TC009593",
+    "title": "Deformation‐Controlled Fluid Migration During Late Cretaceous Rift Inversion and Paleogene Alpine Convergence in the Northeastern Pyrenees Constrained by 40Ar/39Ar Stepwise Crushing of K‐Feldspar",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026TC009593?af=R",
+    "authors": [
+      "Intan Chalid, \nJan R. Wijbrans, \nYang Wu, \nLeo M. Kriegsman, \nKlaudia F. Kuiper"
+    ],
+    "summary": "Tectonics, Volume 45, Issue 12, December 2026.",
+    "source": "Wiley: Tectonics: Table of Contents",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/s41586-026-11503-6",
     "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
     "link": "https://www.nature.com/articles/s41586-026-11503-6",
