@@ -1,5 +1,1230 @@
 [
   {
+    "id": "https://www.nature.com/articles/d41586-026-03914-2",
+    "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+    "link": "https://www.nature.com/articles/d41586-026-03914-2",
+    "authors": [
+      "Davide Castelvecchi"
+    ],
+    "summary": "Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03914-2\">doi:10.1038/d41586-026-03914-2</a>Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.",
+    "source": "Nature",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03530-0",
+    "title": "The last famous astronaut",
+    "link": "https://www.nature.com/articles/d41586-026-03530-0",
+    "authors": [
+      "June Emerson Gray"
+    ],
+    "summary": "Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03530-0\">doi:10.1038/d41586-026-03530-0</a>Reality check.",
+    "source": "Nature",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04061-4",
+    "title": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
+    "link": "https://www.nature.com/articles/d41586-026-04061-4",
+    "authors": [
+      "Nisha Gaind",
+      "Davide Castelvecchi"
+    ],
+    "summary": "Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04061-4\">doi:10.1038/d41586-026-04061-4</a>Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.",
+    "source": "Nature",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03758-w",
+    "title": "How to spot a sham scientific society — and protect your reputation",
+    "link": "https://www.nature.com/articles/d41586-026-03758-w",
+    "authors": [
+      "Max Kozlov"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03758-w\">doi:10.1038/d41586-026-03758-w</a>As artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity sleuths and university officials share how scientists can avoid being misled.",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04034-7",
+    "title": "I work with an astronaut on Earth-bound research — perhaps you could, too",
+    "link": "https://www.nature.com/articles/d41586-026-04034-7",
+    "authors": [
+      "Jia Li"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04034-7\">doi:10.1038/d41586-026-04034-7</a>Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders must nurture them.",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04041-8",
+    "title": "This ‘immortal’ jellyfish can escape death — now biologists know how",
+    "link": "https://www.nature.com/articles/d41586-026-04041-8",
+    "authors": [
+      "Gemma Conroy"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04041-8\">doi:10.1038/d41586-026-04041-8</a>A tiny jellyfish that can return to a youthful state might offer clues about how to reverse ageing.",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03850-1",
+    "title": "What’s a Nobel prize really worth?",
+    "link": "https://www.nature.com/articles/d41586-026-03850-1",
+    "authors": [
+      "Elliot Yates"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03850-1\">doi:10.1038/d41586-026-03850-1</a>Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as valuable as it seems.",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04063-2",
+    "title": "AI researchers’ big fear: being responsible for a technology they do not control",
+    "link": "https://www.nature.com/articles/d41586-026-04063-2",
+    "authors": [
+      "Elizabeth Gibney"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04063-2\">doi:10.1038/d41586-026-04063-2</a>At the NeurIPS AI conference, scientists are grappling with the feeling that they are losing grip on the most powerful forms of the technology they helped to create.",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41586-026-11471-x",
+    "title": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
+    "link": "https://www.nature.com/articles/s41586-026-11471-x",
+    "authors": [
+      "Stephane Ferretti",
+      "Jacques Hamon",
+      "Ruben de Kanter",
+      "Clemens Scheufler",
+      "Rita Andraos-Rey",
+      "Stephanie Barbe",
+      "Elisabeth Bechter",
+      "Jutta Blank",
+      "Vincent Bordas",
+      "Ernesta Dammassa",
+      "Andrea Decker",
+      "Noemi Di Nanni",
+      "Marion Dourdoigne",
+      "Elena Gavioli",
+      "Marc Hattenberger",
+      "Alisa Heuser",
+      "Christelle Hemmerlin",
+      "Jürgen Hinrichs",
+      "Grainne Kerr",
+      "Laurent Laborde",
+      "Isabel Jaco",
+      "Eloísa Jiménez Núñez",
+      "Hans-Joerg Martus",
+      "Cornelia Quadt",
+      "Markus Reschke",
+      "Vincent Romanet",
+      "Fanny Schaeffer",
+      "Joseph Schoepfer",
+      "Maxime Schrapp",
+      "Ross Strang",
+      "Hans Voshol",
+      "Markus Wartmann",
+      "Sarah Welly",
+      "Frédéric Zécri",
+      "Francesco Hofmann",
+      "Henrik Möbitz",
+      "Marta Cortés-Cros"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11471-x\">doi:10.1038/s41586-026-11471-x</a>Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04009-8",
+    "title": "Brains co-opted by cancer can unleash damage across the body",
+    "link": "https://www.nature.com/articles/d41586-026-04009-8",
+    "authors": [
+      "Elie Dolgin"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04009-8\">doi:10.1038/d41586-026-04009-8</a>A single mutation sparks tumour–brain communication that helps cancer to grow.",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04030-x",
+    "title": "What the world’s fastest growing bacteria are teaching biologists about evolution",
+    "link": "https://www.nature.com/articles/d41586-026-04030-x",
+    "authors": [
+      "Ewen Callaway"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04030-x\">doi:10.1038/d41586-026-04030-x</a>Bacteria growing continuously in specialized vessels have become remarkably fast at cell replication.",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04042-7",
+    "title": "New AlphaFold model maps hidden chemical signals in cells",
+    "link": "https://www.nature.com/articles/d41586-026-04042-7",
+    "authors": [
+      "Ewen Callaway"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04042-7\">doi:10.1038/d41586-026-04042-7</a>The tool predicts the activity of ‘kinase’ enzymes and could be a component of a future virtual cell.",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41586-026-11529-w",
+    "title": "Author Correction: Food systems transformation would reshape global agriculture",
+    "link": "https://www.nature.com/articles/s41586-026-11529-w",
+    "authors": [
+      "Matthew Gibson",
+      "Marina Sundiang",
+      "Daniel Mason-D’Croz",
+      "Thais Diniz Oliveira",
+      "Felicitas Beier",
+      "Lauren Benavidez",
+      "Astrid Bos",
+      "Maksym Chepeliev",
+      "Jonathan Doelman",
+      "Shahnila Dunston",
+      "Shinichiro Fujimori",
+      "Tomoko Hasegawa",
+      "Petr Havlik",
+      "Jordan Hristov",
+      "Jonas Jägermeyr",
+      "Marta Kozicka",
+      "Marijke Kuiper",
+      "Ipsita Kumar",
+      "Page Kyle",
+      "Thijs de Lange",
+      "Benjamin Leon Bodirsky",
+      "Hermann Lotze-Campen",
+      "Hermen Luchtenbelt",
+      "David Meng-Chuen Chen",
+      "Abhijeet Mishra",
+      "Christoph Müller",
+      "Gerald Nelson",
+      "Amanda Palazzo",
+      "Ignacio Perez Dominguez",
+      "Alexander Popp",
+      "Ronald Sands",
+      "Marco Springmann",
+      "Elke Stehfest",
+      "Timothy B. Sulser",
+      "Kiyoshi Takahashi",
+      "Gianmaria Tassinari",
+      "Ferike Thom",
+      "Philip Thornton",
+      "Kazuaki Tsuchiya",
+      "Willem-Jan van Zeist",
+      "Hans van Meijl",
+      "Dominique van der Mensbrugghe",
+      "Detlef Van Vuuren",
+      "Hannah H. E. van Zanten",
+      "Isabelle Weindl",
+      "Keith Wiebe",
+      "Xin Zhao",
+      "Mario Herrero"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11529-w\">doi:10.1038/s41586-026-11529-w</a>Author Correction: Food systems transformation would reshape global agriculture",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.ael6226?af=R",
+    "title": "Simulation theory goes to space",
+    "link": "https://www.science.org/doi/abs/10.1126/science.ael6226?af=R",
+    "authors": [
+      "Matthew Kleban"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1194-1194, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aej0110?af=R",
+    "title": "Animating Earth",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aej0110?af=R",
+    "authors": [
+      "Nathaniel Comfort"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1193-1193, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.adz5646?af=R",
+    "title": "A martian meteorite that formed ≳4.1 billion years ago samples Mars’ early crust and mantle",
+    "link": "https://www.science.org/doi/abs/10.1126/science.adz5646?af=R",
+    "authors": [
+      "Yang Liu, Lee M. Saper, Elizabeth Ann Bell, Chi Ma, Haoyu Li, Jinping Hu, Yunbin Guan, Hayward Melton, Alicia M. Cruz-Uribe, Teng Ee Yap, François L. H. Tissot, Claire E. Bucholz, Karen Ziegler, Carl B. Agee"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1232-1237, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-10-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aed1271?af=R",
+    "title": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aed1271?af=R",
+    "authors": [
+      "Xupeng Yang, Chen Yang, Yingcheng Wu, Wenying Xu, Haoyu Zhang, Bozhi Luo, Xifu Cheng, Jiaqiang Ma, Yanan Xu, Yuanzhou Zhang, Jingying Hu, Ningzhe Li, Dan Zhao, Zheng Gao, Jian Zhou, Rutao Cui, Daming Gao, Wenxin Qin, Wei Hua, Jia Fan, Cun Wang, Qiang Gao"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aed2894?af=R",
+    "title": "Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aed2894?af=R",
+    "authors": [
+      "Yongqi Yu, Ziwei Lin, Aping Guo, Zhuoran Lin, Di Liu, Ruiyuan Zhang, Jinwoo Shin, Lin Shi, Yue Wu, Matthew McCormack, Lei Li, Jen Sheen, Kun-hsiang Liu"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aed6509?af=R",
+    "title": "Early-life conditions shape lifetime reproductive outcomes in a wild mammal",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aed6509?af=R",
+    "authors": [
+      "Lauren Petrullo, David M. Delaney, Stan Boutin, Jeffrey E. Lane, Andrew G. McAdam, Ben Dantzer"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1243-1247, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aee1827?af=R",
+    "title": "Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aee1827?af=R",
+    "authors": [
+      "Mostafa Othman, Austin G. Kuba, Madhubanti Mukherjee, Victor Boureau, Deniz Türkay, Chiara Ongaro, Vladislav Slama, Anaël Jaffrès, Virginia Carnevali, Julian A. Steele, Eduardo Solano, Jonathan S. Austin, Pascal Schouwink, Andrea Vezzosi, Nikolaos Lempesis, Hugo James André Quest, Kerem Artuk, Jonas Lasse Diekmann, Hilal Aybike Can, Daniel A. Jacobs, Michele De Bastiani, Adriana Paracchino, Lisa Champault, Huygen J. Jöbsis, Maartje van der Meer, Mounir D. Mensi, Amit Kumar Sachan, Muzhi Li, Stefan Zeiske, Bin Chen, Sandra Jenatsch, Mark Khenkin, Steven Melendez, Marko Remec, Carolin Ulbrich, Wolfgang Tress, Sascha Feldmann, Nicholas Rolston, Fan Fu, Tom J. Savenije, Nicolas Blondiaux, Edward H. Sargent, Ursula Rothlisberger, Quentin Jeangros, Christophe Ballif, Aïcha Hessler-Wyser, Christian M. Wolff"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aee9865?af=R",
+    "title": "Multidisciplinary approach reveals archaeological Indigenous breads in the Amazon",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aee9865?af=R",
+    "authors": [
+      "Laura Pereira Furquim, Kelly Brandão, Deepak Kumar Jha, Daniel Cangussu, Jennifer Watling, Sadie Weber, Ximena Villagran, André Strauss, Carlos Augusto da Silva, Valérie F. Schwab, Gerd Gleixner, Ricardo Fernandes, Gilton Mendes dos Santos, Eduardo Neves, Patrick Roberts"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1220-1225, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aef3421?af=R",
+    "title": "CO2-driven chemical recycling of dynamic polymers",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aef3421?af=R",
+    "authors": [
+      "Ru Qiao, Hongxi Luo, Zhi-Qiang Wang, Yuanxin Deng, Da-Hui Qu, He Tian, Ben L. Feringa, Qi Zhang"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1248-1253, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeh5125?af=R",
+    "title": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeh5125?af=R",
+    "authors": [
+      "Tao Hong and William R. Stauffer"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1226-1231, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aei0873?af=R",
+    "title": "Coupling of electron-bifurcation modules powers aromatic ring reduction",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aei0873?af=R",
+    "authors": [
+      "Lena Appel, Anuj Kumar, Davide Tamborrini, Tomas C. Pascoa, Kanwal Kayastha, Ulrich Ermler, Tim Kettler, Stefan Bohn, Tristan Reif-Trauttmansdorff, Benjamin D. Engel, Jan M. Schuller, Matthias Boll"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aei8587?af=R",
+    "title": "Androgen deprivation induces prostate epithelial ferroptosis",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aei8587?af=R",
+    "authors": [
+      "Weiping Li, Jing-Bo Zhou, Zejian Wang, Fereshteh Zandkarimi, Sviatlana N. Samovich, Tal Hirschhorn, Teresa A. Milner, Shouhong Xuan, John R. Christin, Caroline J. Laplaca, Andrew S. Greenberg, John P. Chute, Hanina Hibshoosh, Hülya Bayir, Valerian E. Kagan, Brent R. Stockwell, Michael M. Shen"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aej0828?af=R",
+    "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aej0828?af=R",
+    "authors": [
+      "James T. Okoh, Jacqunae L. Mays, Dasol Han, Emily Brumley, Jin Park, Sudha Janaki-Raman, Edward D. Kantz, Isabella Biscocho, Lingjie He, Ping J. Zhu, Jillian L. Waters, Sean W. Dooling, Hongyi Zhou, Nicolas A. DeBeaubien, Lynnette N. Jackson, Vasiliki Karalis, Santosh Kumar Kuncha, Yuwei Liu, Lucas C. Reineke, Advait Subramanian, Paymaan Jafar-Nejad, Peter Walter, Jeannie Chin, Mauro Costa-Mattioli"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aej9101?af=R",
+    "title": "Geometric-phase resonators",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aej9101?af=R",
+    "authors": [
+      "Daria Smirnova, Yuma Kawaguchi, Filipp Komissarenko, Daria Kafeeva, Dmitry Yasnov, Svetlana Kiriushechkina, Anton Vakulenko, Andrea Alù, Jeffery Allen, Monica Allen, Alexander B. Khanikaev"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1254-1258, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeg1460?af=R",
+    "title": "Meta–decision-making in hierarchical planning",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeg1460?af=R",
+    "authors": [
+      "Tianyuan Teng and Peter Dayan"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1259-1264, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeg6262?af=R",
+    "title": "Mechanically assisted symmetry reconstruction for extraordinary piezoelectricity",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeg6262?af=R",
+    "authors": [
+      "Jinhui Fan, Xiaoyan Lu, Chonghe Wang, Yunpeng Ma, Zijian Hong, Yuzhao Qi, Yanzhe Dong, Xiaoyue Zhang, Chuchu Yang, Yongchun Zou, Xu Zheng, Jiemei Yang, Xiaolong Li, Qian Li, Xiang Xu, Si-Young Choi, Jiyan Dai, Wenwu Cao, Dragan Damjanovic, Hui Li"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1214-1219, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeg9760?af=R",
+    "title": "Petroseismic evidence for eruptible magma underneath Toba",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeg9760?af=R",
+    "authors": [
+      "F. Magrini, L. De Siena, F. Forni, G. Diaferia, N. Riel, B. J. P. Kaus"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1238-1242, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aea1196?af=R",
+    "title": "Ancient evolution of human pathogens",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aea1196?af=R",
+    "authors": [
+      "Charlotte J. Houldcroft and Christina Warinner"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1197-1204, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8539?af=R",
+    "title": "In Other Journals",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8539?af=R",
+    "authors": [
+      "Corinne Simonti, and Jesse Smith, Mattia Maroso, Stella M. Hurtley, Marc S. Lavine, Madeleine Seale, Brad Wible, and Jesse Smith"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1206-1207, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8540?af=R",
+    "title": "Without a permission slip",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8540?af=R",
+    "authors": [
+      "Navid B. Saleh"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1266-1266, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen2301?af=R",
+    "title": "The X-factor for breaking down carbon rings",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen2301?af=R",
+    "authors": [
+      "John W. Peters and Nishya Mohamed-Raseek"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1184-1185, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen2719?af=R",
+    "title": "GATOR aid to the rescue",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen2719?af=R",
+    "authors": [
+      "David M. Feliciano"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1183-1184, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen3292?af=R",
+    "title": "Prostate cancer death by ferroptosis",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen3292?af=R",
+    "authors": [
+      "Sophia Manukian and Scott J. Dixon"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1186-1187, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen3852?af=R",
+    "title": "How cancer recruits the brain",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen3852?af=R",
+    "authors": [
+      "Frank Winkler"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1187-1188, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aem8406?af=R",
+    "title": "Add Arctic amphibians to conservation plans",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aem8406?af=R",
+    "authors": [
+      "Amaël Borzée and Irina V. Maslova"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1196-1196, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aek8712?af=R",
+    "title": "Closing the HBCU research capacity gap",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aek8712?af=R",
+    "authors": [
+      "M. C. Brown"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1195-1196, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aem6771?af=R",
+    "title": "Upgrade tiger corridors in India",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aem6771?af=R",
+    "authors": [
+      "Sandeep Sharma and Trishna Dutta"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1195-1195, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo7235?af=R",
+    "title": "Erratum for the Research Article “Height does not impair the hydraulic system of the tallest tropical Dipterocarp trees”",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo7235?af=R",
+    "authors": [],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo7900?af=R",
+    "title": "Erratum for the Report “Lacking control increases illusory pattern perception”",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo7900?af=R",
+    "authors": [],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8962?af=R",
+    "title": "Power struggle",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8962?af=R",
+    "authors": [
+      "Catherine Offord"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1178-1182, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8976?af=R",
+    "title": "Researchers unlock new rules of blood-brain barrier",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8976?af=R",
+    "authors": [
+      "Jennie Erin Smith"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1168-1169, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8977?af=R",
+    "title": "A workhorse of quantum computing gets a long-overdue makeover",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8977?af=R",
+    "authors": [
+      "Zack Savitsky"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1170-1171, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8978?af=R",
+    "title": "HHS proposal would ease ethical oversight of some human studies",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8978?af=R",
+    "authors": [
+      "Sara Reardon"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1171-1172, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8979?af=R",
+    "title": "A 1977 pandemic killed 700,000 people, right? No, it didn’t",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8979?af=R",
+    "authors": [
+      "Kai Kupferschmidt"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1172-1173, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8980?af=R",
+    "title": "Sulfur may supercharge horses’ athletic prowess",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8980?af=R",
+    "authors": [
+      "Erik Stokstad"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1173-1174, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8981?af=R",
+    "title": "NIH plans mandate to post papers as preprints",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8981?af=R",
+    "authors": [
+      "Jeffrey Brainard"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1174-1175, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8982?af=R",
+    "title": "Human ancestors butchered an elephant 2.6 million years ago",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8982?af=R",
+    "authors": [
+      "Ann Gibbons"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1176-1177, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo9273?af=R",
+    "title": "U.S. rollout of ultraprocessed food definition baffles researchers",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo9273?af=R",
+    "authors": [
+      "Dan Charles"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1177-1177, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen6220?af=R",
+    "title": "Answering biology’s biggest questions requires mesoscale exploration",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen6220?af=R",
+    "authors": [
+      "Qionghai Dai"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen8879?af=R",
+    "title": "The science of social media in court",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen8879?af=R",
+    "authors": [
+      "Jay J. Van Bavel"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1163-1163, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aej1866?af=R",
+    "title": "Research to improve the psychological well-being of dogs",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aej1866?af=R",
+    "authors": [
+      "Kafui Dzirasa, Margaret Gruen, Jean Mary Zarate, Ishmail Abdus-Saboor, Raag Airan, David Anderson, Sharon Campbell, David E. Carlson, Frances Chen, Tonya Cherukuri, Latasha Crawford, Gail C. Golab, C. Rory Goodwin, Anamarie Johnson, Shaniece Jones, Conor Liston, Hannes Lohi, Erica Kimmerling, Stephanie A. Montgomery, Louis J. Muglia, Natasha Olby, Sudip S. Parikh, Talmo D. Pereira, Matthias Stangl, Christofer Nelson, Hongkui Zeng, Lindsay Marshall, Kathleen Conlee, and Brian Hare"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1189-1192, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8538?af=R",
+    "title": "In Science Journals",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8538?af=R",
+    "authors": [
+      "Michael Funk, and Keith T. Smith, Phil Szuromi, Sacha Vignieri, Angela Hessler, Jake S. Yeston, Ian S. Osborne, John Foley, Mattia Maroso, Leoma Bere, Corinne Simonti, Michael A. Funk, Priscilla N. Kelly, Stella M. Hurtley, Unnati Sonawala, and Madeleine Seale"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1205-1207, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41561-026-02148-1",
+    "title": "Large sulfur isotope fractionation suggested during microbial sulfate reduction at low sulfate levels",
+    "link": "https://www.nature.com/articles/s41561-026-02148-1",
+    "authors": [
+      "V. Pasquier",
+      "J. Marin-Carbonne",
+      "D. A. Fike",
+      "G. Paris",
+      "P. Cartigny",
+      "I. Halevy"
+    ],
+    "summary": "Nature Geoscience, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41561-026-02148-1\">doi:10.1038/s41561-026-02148-1</a>Sulfur isotopes in natural pyrites suggest that large microbial fractionations may persist even under sulfate scarcity, suggesting that the early microbial metabolism of dissimilatory sulfate reduction may have been active by about 2.7 Gyr ago.",
+    "source": "Nature Geoscience",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80446-3",
+    "title": "Reciprocal dependence between heterochromatic silencing factors promotes pollen germination under heat stress",
+    "link": "https://www.nature.com/articles/s41467-026-80446-3",
+    "authors": [
+      "Lei Li",
+      "Qianqian Hu",
+      "Yi Zhao",
+      "Huaihao Yang",
+      "Xiaoyi Chen",
+      "Zhilin Li",
+      "Yu Zhang",
+      "Binglian Zheng"
+    ],
+    "summary": "Nature Communications, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80446-3\">doi:10.1038/s41467-026-80446-3</a>Pollen silences most transposable elements despite its loosely packed chromatin, but how this is achieved is unclear. Here, the authors show that ARID1 and HDA6 depend on each other to maintain basal heterochromatin in pollen and support pollen germination under heat stress.",
+    "source": "Nature Communications",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80142-2",
+    "title": "ER fusogens maintain membrane reservoir to ensure brain function",
+    "link": "https://www.nature.com/articles/s41467-026-80142-2",
+    "authors": [
+      "Hanchi Miao",
+      "Yuqi Wang",
+      "Yingying Huang",
+      "Haoyang Zhang",
+      "Lexin Zheng",
+      "Xin Zhou",
+      "Xiaoqun Wang",
+      "Dongmei Tang",
+      "Qing Xie",
+      "Lei Xue",
+      "Junjie Hu"
+    ],
+    "summary": "Nature Communications, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80142-2\">doi:10.1038/s41467-026-80142-2</a>Why would the endoplasmic reticulum (ER) need to become a web of membranes? Hu and colleagues report that the ER fusogen ATL, by generating the network, allows lipid synthesis sufficient to support cerebellar development and synaptic transmission.",
+    "source": "Nature Communications",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80373-3",
+    "title": "HTLV-1c infection and pulmonary disease is defined by chronic T-cell activation and high expression of TIM-3",
+    "link": "https://www.nature.com/articles/s41467-026-80373-3",
+    "authors": [
+      "Ashley Hirons",
+      "Nicholas Hirons",
+      "Lauren Burmas",
+      "Samantha L. Grimley",
+      "Paula Ellenberg",
+      "Ashley Huey Yiing Yap",
+      "Daniel Sijmons",
+      "Sarah Collins",
+      "Mohammad Radwanur Talukder",
+      "Allegra Holloway Vickas",
+      "Kevin John Selva",
+      "Amy W. Chung",
+      "Georges Khoury",
+      "Lloyd Einsiedel",
+      "Jennifer A. Juno",
+      "Damian FJ Purcell"
+    ],
+    "summary": "Nature Communications, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80373-3\">doi:10.1038/s41467-026-80373-3</a>HTLV-1c infection, endemic in Central Australia, causes chronic T-cell activation with distinctive hallmarks of exhaustion. Hirons et al show that this links to the development of irreversible pulmonary disease and overall poorer health for people living with HTLV-1c.",
+    "source": "Nature Communications",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80449-0",
+    "title": "Scalable intensification of CO<sub>2</sub>-to-methanol conversion in polymeric membrane reactors",
+    "link": "https://www.nature.com/articles/s41467-026-80449-0",
+    "authors": [
+      "Jeong-Un Jang",
+      "Hyerim Kim",
+      "Huiryung Heo",
+      "Chun-Jae Yoo",
+      "Kyeongsu Kim",
+      "Dong-Yeun Koh"
+    ],
+    "summary": "Nature Communications, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80449-0\">doi:10.1038/s41467-026-80449-0</a>This work reports a polymeric hollow fiber membrane reactor that selectively removes water during high pressure carbon dioxide hydrogenation to enhance methanol productivity and overcome equilibrium limits, with process level assessments indicating potential reductions in production costs and carbon footprint.",
+    "source": "Nature Communications",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79762-5",
+    "title": "Hepatocyte SERPINE2 attenuates hepatic ischemia-reperfusion injury through E2F1-TRIM28-mediated NRF2 stabilization",
+    "link": "https://www.nature.com/articles/s41467-026-79762-5",
+    "authors": [
+      "Ruiqi Sun",
+      "Suchen Bian",
+      "Zhi Liang",
+      "Jing Zhao",
+      "Ning Wang",
+      "Yating Zhao",
+      "Longjie Yu",
+      "Wentao Zhao",
+      "Xinyu Tong",
+      "Cifeng Cai",
+      "Shiyu Zhang",
+      "Zhe Yang",
+      "Shusen Zheng",
+      "Haiyang Xie",
+      "Penghong Song"
+    ],
+    "summary": "Nature Communications, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79762-5\">doi:10.1038/s41467-026-79762-5</a>Ischemia-reperfusion injury can impair liver graft function. Here, the authors show that hepatocyte SERPINE2 limits this injury in mice by stabilizing NRF2 through E2F1 and TRIM28, sustaining antioxidant defence.",
+    "source": "Nature Communications",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79974-9",
+    "title": "Non-perturbative THz nonlinearities unlock symmetry-forbidden harmonic generation",
+    "link": "https://www.nature.com/articles/s41467-026-79974-9",
+    "authors": [
+      "Ali Maleki",
+      "Lu Wang",
+      "Ilhem Bargaoui",
+      "Hesam Heydarian",
+      "Wei Cui",
+      "Jean-Michel Guay",
+      "Ksenia Dolgaleva",
+      "Robert W. Boyd",
+      "Thomas Brabec",
+      "Jean-Michel Ménard"
+    ],
+    "summary": "Nature Communications, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79974-9\">doi:10.1038/s41467-026-79974-9</a>High-harmonic generation in centrosymmetric materials is typically restricted to odd orders. Here, multi-step saturable transmission in graphene oxide gives rise to coherent even-like terahertz harmonics, providing an unconventional pathway that does not rely on symmetry breaking.",
+    "source": "Nature Communications",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80209-0",
+    "title": "Unlocking bacterial cellulose functionalisation: comparative genetic and co-culture strategies in <i>Komagataeibacter</i>",
+    "link": "https://www.nature.com/articles/s41467-026-80209-0",
+    "authors": [
+      "Anastasiya Kishkevich",
+      "Katie Gilmour",
+      "Gianluca Prezza",
+      "Maria Tsampika Manoli",
+      "M. Auxiliadora Prieto",
+      "Martyn Dade-Robertson",
+      "Meng Zhang",
+      "Tom Ellis"
+    ],
+    "summary": "Nature Communications, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80209-0\">doi:10.1038/s41467-026-80209-0</a>Many Komagataeibacter species can produce bacterial cellulose (BC), however, a direct benchmarking between species is lacking. Here the authors evaluate BC functionalization strategies across four widely used species: K. rhaeticus, K. xylinus, K. medellinensis, and K. sucrofermentans.",
+    "source": "Nature Communications",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80018-5",
+    "title": "A flexible coordination network that separates the methanol-toluene azeotrope by cooperative pore-opening and sieving",
+    "link": "https://www.nature.com/articles/s41467-026-80018-5",
+    "authors": [
+      "Dan Li",
+      "Shao-Jie Qin",
+      "Mei-Yan Gao",
+      "Cheng-Hua Deng",
+      "Shi-Qiang Wang",
+      "Kyriaki Koupepidou",
+      "Shao-Dan Fu",
+      "Bai-Qiao Song",
+      "Ai-Xin Zhu",
+      "Qing-Yuan Yang",
+      "Ken-ichi Otake",
+      "Susumu Kitagawa",
+      "Michael J. Zaworotko"
+    ],
+    "summary": "Nature Communications, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80018-5\">doi:10.1038/s41467-026-80018-5</a>Flexible coordination networks with guest-induced switching from closed to open pore structures are of interest for azeotropic separations, but their open pore structures often suffer from coadsorption. Here the authors report a Cu coordination network for methanol and toluene separation based on selective pore opening and molecular sieving.",
+    "source": "Nature Communications",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s43247-026-04128-0",
+    "title": "Author Correction: Melting of fluorine-rich biotite as a mechanism for generating lithium-rich granites",
+    "link": "https://www.nature.com/articles/s43247-026-04128-0",
+    "authors": [
+      "Matthew C. Morris",
+      "Owen M. Weller",
+      "Caroline R. Soderman",
+      "Marie Edmonds",
+      "Charles D. Beard",
+      "Christopher M. Yeomans"
+    ],
+    "summary": "Communications Earth &amp; Environment, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04128-0\">doi:10.1038/s43247-026-04128-0</a>Author Correction: Melting of fluorine-rich biotite as a mechanism for generating lithium-rich granites",
+    "source": "Communications Earth & Environment",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012825226004034",
+    "title": "Shale deformation across scales: strain localisation, fabric evolution and fluid-mechanical coupling from diagenesis to tectonic deformation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012825226004034?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 9 December 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Christopher K. Morley",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006990",
+    "title": "Mercury isotope constraints on the role of volcanism during the Cambrian Explosion",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006990?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 February 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 699Author(s): Yiquan Ma, Huaguo Wen, Runsheng Yin, Stephen E. Grasby, Philip A.E. Pogge von Strandmann, Fang Hao",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007004",
+    "title": "Geochemical heterogeneity and structural context of geothermal-fluid evolution in the Eastern Himalayan Syntaxis",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007004?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 February 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 699Author(s): Manlin Li, Jihong Qi, Mo Xu, Hongbin Zhan, Hui Li, Qingchun Li, Xiao Li",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125778",
+    "title": "Drought Propagation Over Land as a Source of Subseasonal Predictability",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125778?af=R",
+    "authors": [
+      "Sudhanshu Kumar, \nDi Tian"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126454",
+    "title": "The Role of Evolving Tectonic Style in Governing Metal Mineralization in Mountain Belts",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126454?af=R",
+    "authors": [
+      "Alex Copley"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125988",
+    "title": "Basic State Dependence of the Stratospheric Pathway in the Atmospheric Response to Arctic Sea Ice Loss",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125988?af=R",
+    "authors": [
+      "Elizabeth Collingwood, \nLantao Sun, \nClara Deser, \nIsla Simpson, \nMichael Sigmond"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125900",
+    "title": "Dominant Pathways of Anomalous Terrestrial Water Storage Loss",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125900?af=R",
+    "authors": [
+      "P. Greve, \nA. Dengri, \nS. P. Heselschwerdt"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126290",
+    "title": "Three‐Dimensional Tracking of a Storm‐Time Low‐Latitude Plasma Patch From Coordinated GOLD Dark Limb Observations and TEC Maps",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126290?af=R",
+    "authors": [
+      "Dexin Ren, \nJiuhou Lei, \nJiatong Gu, \nQi Jiang, \nZhongli Li, \nXuetao Chen"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "10.1029/grl.73707",
+    "title": "Issue Information",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/grl.73707?af=R",
+    "authors": [
+      null
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126762",
+    "title": "Dynamic Prediction of Global ECH Waves in the Magnetosphere Using a Novel Two‐Stage Deep Learning Model",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126762?af=R",
+    "authors": [
+      "Yunxiang Chen, \nQinghua Zhou, \nYihua He, \nFuliang Xiao, \nSi Liu, \nZhoukun Deng, \nSai Zhang, \nZhonglei Gao, \nChang Yang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GC013204",
+    "title": "Tonian Carbonate δ13C Records in the Northern Flinders Ranges, South Australia: Regional Controls and Global Chemostratigraphic Correlation",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GC013204?af=R",
+    "authors": [
+      "Georgina M. Virgo, \nAlan S. Collins, \nJuraj Farkaš, \nDarwinaji Subarkah, \nMorgan L. Blades, \nFred T. Bowyer, \nElias J. Rugen, \nKathryn J. Amos"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S001670372600801X",
+    "title": "Halogen records of magmatic evolution in the Sierra Nevada Arc and Batholith, California",
+    "link": "https://www.sciencedirect.com/science/article/pii/S001670372600801X?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 10 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): César Bucheli, George Segee-Wright, Jaime D. Barnes, Jade Star Lackey, Lisa D. Stockli, Daniel F. Stockli, Justine G. Grabiec, Emily H.G. Cooperdock",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/doi/10.1130/G55631.1/801437/Inherited-cratonic-weakening-of-South-China",
+    "title": "Inherited cratonic weakening of South China lithosphere driven by a mantle plume",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/doi/10.1130/G55631.1/801437/Inherited-cratonic-weakening-of-South-China",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\">Plume-driven destruction of cratonic lithosphere raises the question of how mantle plumes contribute to cratonic weakening. We address this question by presenting a new electrical resistivity model of South China that reveals the Cretaceous−Oligocene graben systems, arc-like features, and disconnected lithospheric roots with increasing depth, implying a tectonic decoupling among the upper crust, lower lithosphere, and asthenosphere. Moreover, the lithosphere thins northward, and a divergent structure is developed at its base. These features demonstrate the control of deep processes on shallow responses. We interpret this spatiotemporal correlation as reflecting plume-driven welding and weakening of the earlier microcontinents of South China, manifested as isolated lithospheric roots driven by fluid flow. Our work highlights a Late Cretaceous lithospheric welding process that was not inherited in the Cenozoic owing to continental drift. We suggest that the mantle plume has significantly contributed to this two-stage process by driving the fluid flow.</span>",
+    "source": "Geology Advance Access",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/doi/10.1130/G55203.1/801436/Glacial-ablation-as-a-possible-modulator-of",
+    "title": "Glacial ablation as a possible modulator of aftershocks following the 2022 Luding earthquake (M6.8) in the southeastern Tibetan Plateau",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/doi/10.1130/G55203.1/801436/Glacial-ablation-as-a-possible-modulator-of",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\">Transient postseismic deformation due to pore pressure diffusion, afterslip, and viscoelastic relaxation are commonly invoked to explain the triggering mechanisms of aftershocks. However, studies that analyze aftershocks by calculating Coulomb failure stress changes (ΔCFS) based on these physical mechanisms generally do not account for anomalies in background pore pressure or stress. This study shows that the spatiotemporal distribution of aftershocks of the 2022 M6.8 Luding earthquake is linked to high background pore pressure resulting from glacial ablation of Gongga Mountain in this region. Using a poroelastic finite element model incorporating the region’s background pore pressure variations, we simulated preseismic, coseismic, and postseismic changes in pore pressure and ΔCFS. We found that the coseismic slip of the mainshock initially decreased the pore pressure at the major aftershock region. However, this was followed by a gradual increase in the ΔCFS due to pore pressure diffusion and afterslip. The migrating front of the increasing ΔCFS coincided with aftershock occurrence at the foothills of Gongga Mountain, including two M ≥5 normal faulting events months after the mainshock. These results suggest that variations in background pore pressure, which can be strongly influenced by glacial ablation, played a key role in the aftershocks. This study highlights the potential impact of global warming−induced glacial ablation on seismic activity.</span>",
+    "source": "Geology Advance Access",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/doi/10.2138/am-2026-10349/800871/EPMA-Measurement-of-Hafnium-in-Zircon-Not-a",
+    "title": "EPMA Measurement of Hafnium in Zircon: Not a Trivial Exercise",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/doi/10.2138/am-2026-10349/800871/EPMA-Measurement-of-Hafnium-in-Zircon-Not-a",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Wiedenbeck et al. (1995, 2004) presented geochemical data from several laboratories, for characterization of fragments taken from a large single 238 gram gem-quality zircon crystal, Harvard 91500, for use as a reference material. Their main focus was to determine the age, the rare earth element composition, and the oxygen isotopic values – but also to develop working values for a range of elements present in the crystal, using four geochemical techniques. One technique was electron probe microanalysis (EPMA). The results for Hf from six EPMA labs, however, were conflicting – they were bimodal and did not coincide with the isotope dilution thermal ionization mass spectrometry (ID-TIMS) value, which was believed to represent the actual value. To understand this problem, we have examined possible reasons for the divergent 2004 EPMA results. We determined that the critical factor was the analytical X-ray line used. We have developed an optimized procedure described here, which included evaluating several secondary low concentration Hf standards, and then measured 45 pieces of the 91500 zircon, including 13 pieces from two epoxy mounts from two of the six EPMA labs that had participated in the 2004 study. We provide new information about the Hf content in zircon 91500 as well as suggestions for improved EPMA of Hf in zircon and suggestions for future round-robin studies. Zircon 91500 shows both inter- and intra-granular compositional variability in Hf (902 measurements on 45 fragments) with individual average fragment composition ranging from 0.616 to 0.705 wt% Hf (0.727 to 0.831 wt% HfO<sub>2</sub>), with a total average value of 0.651±0.017 wt% Hf (0.767 wt%±0.020 wt% HfO<sub>2</sub>). Individuals intending to use the Hf content of zircon 91500 as an exact reference value need to accurately determine the composition of the specific fragments they are using by the suggested EPMA procedure, and not uncritically use any published Hf composition.</span>",
+    "source": "American Mineralogist Advance Access",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/doi/10.2138/am-2026-10391/800870/Mineral-chemistry-and-textures-of-garnet-and",
+    "title": "Mineral chemistry and textures of garnet and vesuvianite from the Xianghualing Sn deposit, South China: Implications for fluid evolution and Sn mineralization potential of the skarn system",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/doi/10.2138/am-2026-10391/800870/Mineral-chemistry-and-textures-of-garnet-and",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The Xianghualing large-scale Sn skarn deposit is located in the central-western segment of the Nanling Sn-W metallogenic belt, South China. It displays typical skarnization characterized by abundant silicate minerals such as garnet and vesuvianite, making it an excellent case study for deciphering the hydrothermal fluid conditions and evolutionary processes driving skarn formation. Detailed petrographic observations identify the garnets from Xianghualing into an early-generation (Grt-1) and a late-generation (Grt-2). Grt-1 is the core of garnet without distinct growth zones, whereas Grt-2 represents the rim of garnet and exhibits well-developed oscillatory growth zones. Grt-1 (Grs<sub>63-79</sub>Adr<sub>17-33</sub>) exhibits LREE-depleted, HREE-enriched, and pronounced negative Eu anomalies, whereas Grt-2 (Grs<sub>42-53</sub>Adr<sub>42-54</sub>) shows a significantly higher proportion of andradite end-member together with LREE-enriched, HREE-depleted, and weak positive Eu anomalies. The mineralogical characteristics and variations in elemental composition of Grt-1 and Grt-2 indicate that the hydrothermal fluids forming pre-ore prograde skarn progressively evolved from earlier conditions of low oxygen fugacity, near-neutral pH and relatively closed systems with low water/rock ratios to later conditions of high oxygen fugacity, weakly-acidic pH and relatively open systems with high water/rock ratios. Garnet (average Sn content of 1859 ppm and 5256 ppm in Grt-1 and Grt-2) and vesuvianite (average Sn content 780 ppm) represent major Sn-hosting silicate minerals in Xianghualing deposit. Comparison of Sn content in garnets from compiled Sn and Sn-barren skarn deposits worldwide indicates that high Sn content in garnet (average Sn &gt; 1000 ppm) may serve as a valuable indicator for identifying Sn mineralization potential within skarn systems. The emplacement depth of granitic pluton may be critical to whether lattice-bound Sn of silicate minerals such as garnet and vesuvianite can be remobilized into fluids and subsequently deposited as cassiterite during retrograde alteration. Moreover, the skarnization timing of Xianghualing (155.9 ± 1.0 Ma) determined by vesuvianite U-Pb dating is highly coincident with the ages of granite and Sn mineralization, confirming that U-Pb geochronology of vesuvianite with high U and low common Pb content can serve as a reliable dating method for skarn deposits lacking suitable ore minerals.</span>",
+    "source": "American Mineralogist Advance Access",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/doi/10.2138/am-2026-10232/800869/Genesis-of-Sc-rich-Magbasite-at-Bayan-Obo",
+    "title": "Genesis of Sc-rich Magbasite at Bayan Obo: Implications for Sc-F Complex Stability and Trace Element Partitioning in Hydrothermal Systems",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/doi/10.2138/am-2026-10232/800869/Genesis-of-Sc-rich-Magbasite-at-Bayan-Obo",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Scandium (Sc) is a strategic, critical metal essential for advanced technologies, yet the mechanisms governing its extreme enrichment in giant deposits such as Bayan Obo, China, remain a subject of intense global debate. Understanding the mineralogical hosts and the nature of ore-forming fluids is crucial for developing genetic models for rare-metal mineralization. This study re-evaluates magbasite, a rare Ba–K-bearing double chain silicate, as a potential structural host for Sc in the Bayan Obo hydrothermal system.We employed high-precision wavelength dispersive spectroscopy (WDS-EPMA), laser ablation inductively coupled plasma mass spectrometry (LA-ICP-MS), single-crystal X-ray diffraction, and Raman spectroscopy to characterize the composition, trace-element signatures, crystal structure, and local bonding environment of magbasite. These data were used to evaluate the incorporation of Sc into the <span style=\"font-style: italic;\">M</span>(5)-linked side-ribbon environment, most plausibly through homovalent substitution for trivalent cations, principally Sc<sup>3+</sup> ↔ Fe<sup>3+</sup> with minor involvement of Al<sup>3+</sup>. Trace-element ratios, especially Nb/Ta and Zr/Hf, were used to assess mineral-scale HFSE decoupling during magbasite growth.Our analyses reveal that magbasite contains up to 1.61 wt% Sc<sub>2</sub>O<sub>3</sub> (8003 ppm Sc), with Sc<sup>3+</sup> preferentially associated with the <span style=\"font-style: italic;\">M</span>(5)-linked trivalent-cation environment. Magbasite shows extreme Nb/Ta decoupling, with ratios of 38,966–212,128, and markedly low Zr/Hf ratios of 1.77–3.86, compared with chondritic/mantle-like values of approximately 17–18 and 35–37, respectively. In the context of the Bayan Obo deposit, where Na–F-rich alkaline hydrothermal alteration and fluorite-bearing assemblages are well documented, these features are consistent with precipitation from a local alkaline to carbonate-buffered, F-bearing hydrothermal growth medium rather than from a strongly acidic fluid. A distinct chemical zonation was identified, consisting of Sc-rich cores and Fe-rich rims. This records an early Sc-enriched growth stage followed by Fe-rich overgrowth or replacement during fluid–rock interaction with the carbonate host. Furthermore, the apparent positive Eu anomalies in magbasite should be interpreted cautiously because the Ba-rich matrix may introduce BaO- and/or BaOH- related polyatomic interferences during LA-ICP-MS analysis.These findings redefine the mineralogical hosts of Sc at Bayan Obo and highlight the critical role of extreme fluid fractionation and fluoride complexation in forming world-class rare-metal enrichments. Our results suggest that magbasite may serve as a significant, yet overlooked, indicator mineral for Sc mineralization in similar carbonatite-related environments worldwide.</span>",
+    "source": "American Mineralogist Advance Access",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/gsabulletin/article/doi/10.1130/B38728.1/801435/Basalts-document-the-progressive-lower-crustal",
+    "title": "Basalts document the progressive lower-crustal oceanization during continent–ocean transition",
+    "link": "https://pubs.geoscienceworld.org/gsa/gsabulletin/article/doi/10.1130/B38728.1/801435/Basalts-document-the-progressive-lower-crustal",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\">The transition from continental breakup to seafloor spreading is a key phase in Earth’s tectonic evolution and is integral in the initiation of Wilson cycles and the formation of new oceanic crust. However, the processes and mechanisms governing the transition remain incompletely understood. Here, we report unusual geochemical variations in plagioclase-phyric oceanic crustal basalts from Site U1433 (International Ocean Discovery Program [IODP] Expedition 349) in the South China Sea (SCS), an extinct marginal sea that formed from a Mesozoic continental arc. These basalts formed during early spreading after continent–ocean transition of the southwest sub-basin of the SCS and exhibit increasing Al<sub>2</sub>O<sub>3</sub> and CaO with decreasing MgO contents. The low-MgO samples have positive Ba and Sr anomalies, which are distinct from the anomalies in global mid-ocean-ridge basalts. Such unusual compositions can be formed by melt–rock interactions that occur in plagioclase-rich crust during magma transport. The high-<sup>87</sup>Sr/<sup>86</sup>Sr cores of plagioclase phenocrysts, along with the elevated Dy/Yb and Li/Y ratios of the basalts with positive Sr anomalies, provide robust geochemical evidence for amphibole and plagioclase decomposition within the crust. Given that the southwest sub-basin of the SCS rifted from the Mesozoic arc crust, the plagioclase-rich crust generated during seafloor spreading should be genetically linked to hydrous processes that operated during construction of the middle to lower crust in the antecedent continental arc. These observations are consistent with the gradual transformation of continental crust into oceanic crust via gabbroic oceanization of the lower crust at the time of continent–ocean transition. The hydrous, hot, and ductile nature of the pre-existing arc crust, as constrained by geophysical observations and geological history of the study region, likely governed the process of oceanization. Therefore, the geochemical compositions of oceanic crustal basalts can serve as an archive of the continent–ocean transition, revealing that the pre-rift geological history of the continent could play an important role in both the mode of transition and passive margin development.</span>",
+    "source": "GSA Bulletin Advance Access",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag767",
+    "title": "Pressure-suppressed density-wave-like state and field-sensitive low-temperature resistive anomaly in CsV2Se2O",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag767/9211955?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Altermagnetism combines compensated magnetic order with momentum-dependent spin polarization and provides a distinct framework for exploring correlated electronic states. Here, we investigate the layered vanadium oxychalcogenide CsV<sub>2</sub>Se<sub>2</sub>O, an altermagnet candidate, using X-ray diffraction, angle-resolved photoemission spectroscopy, magnetotransport, magnetic susceptibility, and first-principles calculations. At ambient pressure, the resistivity increases upon cooling in the low-temperature regime and exhibits a density-wave-like anomaly near 100 K, while calculations favor a compensated G-type antiferromagnetic configuration. Pressure progressively suppresses the density-wave-like anomaly, accompanied by a crossover from negative to positive magnetoresistance and anomalous lattice compression at room temperature. At higher pressures, a distinct resistive downturn emerges below approximately 4 K. The downturn shifts to lower temperature and is progressively suppressed by magnetic field. This field-sensitive response is compatible with a superconducting-like contribution. Moreover, the high-pressure state exhibits nearly linear-in-<span style=\"font-style: italic;\">T</span> resistivity over an extended temperature range. These findings establish CsV<sub>2</sub>Se<sub>2</sub>O as a pressure-tunable platform for exploring the interplay of magnetic correlations, electronic reconstruction and emergent low-temperature instabilities in layered square-net materials.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag765",
+    "title": "Air-writing based on a humidity-sensitive logic material",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag765/9211945?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\">Silver chloride is discovered as a pronounced and reproducible humidity-sensitive logic material that switches sharply between ‘0-1’ logic-state, enabling high precision and rapid air-writing without complex recognition pipelines.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag769",
+    "title": "Improving lignocellulosic biomass utilization by overcoming condensation reactions",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag769/9211938?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Condensation reactions, which generate structurally complex and recalcitrant undesired products during lignocellulosic biomass processing, represent a major barrier to efficient biomass valorization. Therefore, suppressing biomass condensation has become a central research focus. This review critically examines condensation pathways during lignin and polysaccharide conversion, focusing on the mechanisms underlying the formation of recalcitrant C–C linkages in lignin and polysaccharide-derived humins, while pointing out unresolved mechanistic questions. Building on these insights, site-specific and non-specific strategies for suppressing condensation are systematically discussed, with particular emphasis on the stabilization of reactive intermediates and the efficient conversion of biomass into value-added chemicals and functional materials. Finally, the remaining challenges associated with these approaches are evaluated, and future directions are proposed toward more selective, sustainable, and scalable lignocellulosic biomass valorization.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag749",
+    "title": "The Hadal Subsurface Biosphere: the next research frontier of Deep Earth and Deep Life",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag749/9211935?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\">Beneath the deepest ocean trenches, fluids circulating through sediments, crust and rocks may sustain a vast, largely unexplored subsurface biosphere that could shape global carbon and energy cycles over geological timescales.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag761",
+    "title": "Quasisymmetry enrichment of continuous topological phase transitions",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag761/9205048?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>In continuous topological phase transitions (CTPTs), the low-energy physics is governed by gap-closing subspaces, where approximate “higher” symmetries, termed quasisymmetries, may emerge. Here, we introduce the notion of quasisymmetry enrichment of these transitions. Focusing on paradigmatic normal-to-Chern insulator transitions, we identify quasisymmetries in the gapless subspaces, which subdivide CTPTs of the same universality class according to quasisymmetry charges. Gapless criticalities with nontrivial charges exhibit regulated phenomena, including intrinsic correlations between charge and pseudospin currents and continuous generalized Hall conductivities governed by the generalized Středa formula, both otherwise undefinable at gapless criticalities. These features arise as quasisymmetry forbids certain matrix elements, rendering the generalized Berry curvature integrable. By establishing quasisymmetry as a fundamental classifying ingredient, our work adds a new dimension for understanding the rich landscape of quantum phase transitions.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag762",
+    "title": "Spin orientation driven polarization in collinear magnets",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag762/9205045?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>In a collinear magnet, the predominant magnetic moments are collectively aligned along a specific spatial orientation, and this alignment may yield intriguing phenomena such as spin orientation driven polarization. It is well known that spin orientation driven polarization is a relativistic effect that widely occurs in various type-II multiferroics. However, a symmetry-based classification theory that describes such a phenomenon and directs the corresponding materials discovery is lacking. Here, we revisit the magnetic structures of collinear magnets and explore the spin-orientation-dependent phenomena therein. Based on symmetry principles, we analyze the spin point groups (SPGs) that are associated with collinear magnets in the non-relativistic regime, demonstrate how relativistic spin-orbit interaction reduces each SPG to various magnetic point groups that are associated with different magnetic alignments, and classify the SPGs with respect to spin orientation driven polarization. We employ our theory to elucidate the mechanisms of spin orientation driven polarization in a variety of type-II multiferroics (from a symmetry point of view). Combined with first-principles simulations, we further show that polarization may be driven in nonpolar collinear magnets (e.g. CuFeS<sub>2</sub>) by reorienting their magnetic alignments. Our theory provides guidelines for designing and discovering materials with spin orientation driven polarization, which will benefit the development of spintronics based on type-II multiferroics and related materials.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag758",
+    "title": "Fully utilizing oxygen and hydrogen in water for stoichiometric production of furoic acid and H2 from furfural by solar refinery",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag758/9204679?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The solar refinery presents a transformative paradigm for using sunlight to extract oxygen and hydrogen from water, enabling the valorization of biomass toward value-added chemicals with green H<sub>2</sub> production. A central challenge in this endeavor lies in the highly reactive and non-selective nature of hydroxyl radical (•OH), whose strong oxidative power often leads to overoxidation and even complete mineralization of organic compounds. Herein, we report the near-stoichiometric co-production of furoic acid and H<sub>2</sub> from furfural and water (C<sub>5</sub>H<sub>4</sub>O<sub>2</sub> + HO–H + sunlight → C<sub>5</sub>H<sub>3</sub>O<sub>2</sub>–OH + H<sub>2</sub>↑), using cuprous oxide-decorated gallium nitride nanowires aligned on a silicon wafer under concentrated solar irradiation. The system delivers a considerable furoic acid rate of 0.28 mmol cm<sup>−2</sup> h<sup>−1</sup> at 3 W cm<sup>−2</sup>, in the concurrent generation of H<sub>2</sub> with &gt; 99% purity at a near-stoichiometric molar ratio (furoic acid/H<sub>2</sub> = 1.1). <span style=\"font-style: italic;\">In-situ</span> spectroscopic characterizations, isotope tracing experiments, and density functional theory (DFT) calculations reveal that Cu<sub>2</sub>O acts as a photogenerated hole mediator via photoinduced Cu<sup>+</sup>/Cu<sup>2+</sup> interconversion. This mechanism enables the <span style=\"font-style: italic;\">in-situ</span> generation of surface-confined hydroxyl radicals from water oxidation while substantially inhibiting their non-selective catalytic properties, thus driving the selective conversion of furfural into furoic acid at a lowered energy barrier without undesirable over-oxidation. Meanwhile, photogenerated electrons are consumed for stoichiometric H<sub>2</sub> production from furfurals reforming with water on the GaN surface. Notably, outdoor testing combined with techno-economic analysis (TEA) confirms the practical viability of fully utilizing oxygen and hydrogen in water for the stoichiometric co-production of furoic acid and high-purity H<sub>2</sub> under real-world conditions. This work demonstrates an unprecedented solar-refinery strategy for biomass valorization using water to yield value-added chemicals and green fuels beyond fossil fuels.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag763",
+    "title": "Atomic-layer memory in space electronics",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag763/9204661?rss=1",
+    "authors": [],
+    "summary": "",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/d41586-026-03991-3",
     "title": "The maggot makes the Malbec",
     "link": "https://www.nature.com/articles/d41586-026-03991-3",
