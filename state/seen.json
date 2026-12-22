@@ -1,5 +1,669 @@
 [
   {
+    "id": "https://www.nature.com/articles/s41586-026-11555-8",
+    "title": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+    "link": "https://www.nature.com/articles/s41586-026-11555-8",
+    "authors": [
+      "Kwang-Soo Kim",
+      "Cory Gardner",
+      "Alissa Cullen",
+      "Jalin A. Stelzer",
+      "Kevin Cho",
+      "Ashish Sharma",
+      "Mati T. Nemera",
+      "Travis Law",
+      "Huma Naz",
+      "Guoyan Zhao",
+      "Harrison W. Gabel",
+      "Gary J. Patti",
+      "Erik S. Musiek",
+      "Tae-Hyuk Ahn",
+      "Jason J. Yi"
+    ],
+    "summary": "Nature, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11555-8\">doi:10.1038/s41586-026-11555-8</a>Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+    "source": "Nature",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04166-w",
+    "title": "Rest Ye Merry, Scientists: a song for this year's science news",
+    "link": "https://www.nature.com/articles/d41586-026-04166-w",
+    "authors": [
+      "Maren Hunsberger",
+      "Nick Petrić Howe",
+      "Catriona Clarke",
+      "Shamini Bundell"
+    ],
+    "summary": "Nature, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04166-w\">doi:10.1038/d41586-026-04166-w</a>A scientific year in review, carol-style.",
+    "source": "Nature",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04133-5",
+    "title": "US NSF pushes for fast-track PhDs for science students",
+    "link": "https://www.nature.com/articles/d41586-026-04133-5",
+    "authors": [
+      "Kaia Glickman"
+    ],
+    "summary": "Nature, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04133-5\">doi:10.1038/d41586-026-04133-5</a>The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability.",
+    "source": "Nature",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03968-2",
+    "title": "How to spot the career wins sitting in your inbox",
+    "link": "https://www.nature.com/articles/d41586-026-03968-2",
+    "authors": [
+      "Claire Hart"
+    ],
+    "summary": "Nature, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03968-2\">doi:10.1038/d41586-026-03968-2</a>Evidence of your achievements can easily get buried in your e-mails. Here’s how to find the important messages and make use of them.",
+    "source": "Nature",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41586-026-11551-y",
+    "title": "Author Correction: Towards autonomous medical artificial intelligence agents",
+    "link": "https://www.nature.com/articles/s41586-026-11551-y",
+    "authors": [
+      "Dyke Ferber",
+      "Lars Hilgers",
+      "Christiane Höper",
+      "Benedict Kinny-Köster",
+      "Jan-Niklas Eckardt",
+      "Katharina Egger-Heidrich",
+      "Marius Bill",
+      "Martin M. K. Schneider",
+      "Jan Clusmann",
+      "Lejla Kadric",
+      "Marcel Oehme",
+      "Maximilian Mayrhofer-Schmid",
+      "Alexander Oeser",
+      "Georg Wölflein",
+      "Isabella C. Wiest",
+      "Jan Moritz Middeke",
+      "A. John Iafrate",
+      "Daniel Truhn",
+      "Dirk Jäger",
+      "Jakob Nikolas Kather"
+    ],
+    "summary": "Nature, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11551-y\">doi:10.1038/s41586-026-11551-y</a>Author Correction: Towards autonomous medical artificial intelligence agents",
+    "source": "Nature",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04045-4",
+    "title": "Artifical general intelligence is coming: taming it will require democratic reforms",
+    "link": "https://www.nature.com/articles/d41586-026-04045-4",
+    "authors": [
+      "Henry Farrell"
+    ],
+    "summary": "Nature, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04045-4\">doi:10.1038/d41586-026-04045-4</a>AI’s effect on societies is a cause for concern. But technologies can also open fresh routes for citizens to make collective decisions.",
+    "source": "Nature",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04177-7",
+    "title": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
+    "link": "https://www.nature.com/articles/d41586-026-04177-7",
+    "authors": [
+      "Elie Dolgin"
+    ],
+    "summary": "Nature, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04177-7\">doi:10.1038/d41586-026-04177-7</a>The company has already filed patent applications related to some of its early findings from the initiative.",
+    "source": "Nature",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03477-2",
+    "title": "Microbe mug shots: what drawing cartoons taught me about communicating science",
+    "link": "https://www.nature.com/articles/d41586-026-03477-2",
+    "authors": [
+      "Marta Tufet Bayona"
+    ],
+    "summary": "Nature, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03477-2\">doi:10.1038/d41586-026-03477-2</a>Marta Tufet used her decades of experience in global health to make illustrations that became a viral hit.",
+    "source": "Nature",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04135-3",
+    "title": "Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance",
+    "link": "https://www.nature.com/articles/d41586-026-04135-3",
+    "authors": [
+      "Jiayou Shi"
+    ],
+    "summary": "Nature, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04135-3\">doi:10.1038/d41586-026-04135-3</a>Those who participate in trials of cell and gene therapies — especially children — need better protection.",
+    "source": "Nature",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41561-026-02145-4",
+    "title": "Widespread acute exposure and health impacts of surface nitrogen dioxide",
+    "link": "https://www.nature.com/articles/s41561-026-02145-4",
+    "authors": [
+      "Jing Wei",
+      "Zhanqing Li",
+      "Zeyu Yang",
+      "Chi Li",
+      "Fan Cheng",
+      "Jun Wang",
+      "Kai Yang",
+      "Daniel Tong",
+      "Susan Anenberg",
+      "Gaige Hunter Kerr",
+      "Folkert Boersma",
+      "Kai Qin",
+      "Song Liu",
+      "Lin Sun",
+      "Jicheng Gong",
+      "Yuming Guo",
+      "Tong Zhu"
+    ],
+    "summary": "Nature Geoscience, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s41561-026-02145-4\">doi:10.1038/s41561-026-02145-4</a>Acute nitrogen dioxide exposure and its associated health risks are widespread worldwide, disproportionately affecting densely populated regions and nearly all megacities, according to a global daily surface nitrogen dioxide dataset developed using satellite observations and machine learning.",
+    "source": "Nature Geoscience",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80742-y",
+    "title": "Flexible sensitive PtSe<sub>2</sub> photodetector array with GHz bandwidth and wide operational temperature range",
+    "link": "https://www.nature.com/articles/s41467-026-80742-y",
+    "authors": [
+      "Zhiyong Zhu",
+      "Hon Ki Tsang",
+      "Yi Wang",
+      "Sheng Wang",
+      "Haoyu Zhang",
+      "Hui Wang",
+      "Dehui Li",
+      "Chenchen Ma",
+      "Jiashu Wang",
+      "Zheng You",
+      "Bo Wang",
+      "Rui You",
+      "Peng Li"
+    ],
+    "summary": "Nature Communications, Published online: 22 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80742-y\">doi:10.1038/s41467-026-80742-y</a>Near-infrared photodetectors often face trade-offs between sensitivity, speed, flexibility, and stability. Here, the authors show that atomically-thin PtSe2 photodetectors achieve 132 A/W responsivity, 37.5 ps response, flexible array imaging, and operation from −150 °C to 400 °C.",
+    "source": "Nature Communications",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-81201-4",
+    "title": "Robust pinning of liquid metal on textile fibrous yarns for on-demand wearable electronic applications",
+    "link": "https://www.nature.com/articles/s41467-026-81201-4",
+    "authors": [
+      "Chang Zhai",
+      "Yizhuo Xu",
+      "Jinyang Ren",
+      "Binhan Wang",
+      "Peng Chen",
+      "Zhigang Xia",
+      "Bin Su"
+    ],
+    "summary": "Nature Communications, Published online: 22 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-81201-4\">doi:10.1038/s41467-026-81201-4</a>The authors propose a force-induced adhesion mechanism in which mechanical force ruptures the oxide skin of liquid metal so it pins onto untreated yarns, and combine it with friction spinning for core-sheath tuneable multimodal wearable textiles.",
+    "source": "Nature Communications",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-81371-1",
+    "title": "Nuclear basket GBPL3 is essential for meiotic nuclear envelope reformation and chromosome condensation/decondensation in <i>Arabidopsis</i>",
+    "link": "https://www.nature.com/articles/s41467-026-81371-1",
+    "authors": [
+      "Yang Xu",
+      "Bingyue Geng",
+      "Jiaxing Sun",
+      "Yingtang Ma",
+      "Xiao Liu",
+      "Mingming Guan",
+      "Hongze Liao",
+      "Dingrong Jin",
+      "Xueqin Zhang",
+      "Benhui Shi",
+      "Jiaqi Sun",
+      "Yu Tang"
+    ],
+    "summary": "Nature Communications, Published online: 22 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-81371-1\">doi:10.1038/s41467-026-81371-1</a>Meiosis ensures genetic diversity through tightly regulated chromatin dynamics. Here by the authors show that GBPL3, a nuclear basket protein with dynamin-like GTPase activity, couples chromatin decondensation and nuclear envelope reformation at the end of meiosis.",
+    "source": "Nature Communications",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-81372-0",
+    "title": "Molecular architecture and activation mechanism of the Vpb4Ea1 insecticidal protein from <i>Bacillus thuringiensis</i>",
+    "link": "https://www.nature.com/articles/s41467-026-81372-0",
+    "authors": [
+      "Ting Zhao",
+      "Ying Zhang",
+      "Zheng Liu",
+      "Liru Chen",
+      "Jie Zhang",
+      "Lili Geng",
+      "Peng Chen"
+    ],
+    "summary": "Nature Communications, Published online: 22 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-81372-0\">doi:10.1038/s41467-026-81372-0</a>In this study, the authors identify an insecticidal protein Vpb4Ea1 and resolve its pore-forming heptameric structure, showing that tuning the pore alters toxicity and providing a framework for insecticide engineering.",
+    "source": "Nature Communications",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80780-6",
+    "title": "Spatiotemporal programming for sustainable urea electrosynthesis via electrochemical carbon capture",
+    "link": "https://www.nature.com/articles/s41467-026-80780-6",
+    "authors": [
+      "Qingshuo Li",
+      "Bincheng Xu",
+      "Yahui Li",
+      "Jinli Fan",
+      "Ying Wang"
+    ],
+    "summary": "Nature Communications, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80780-6\">doi:10.1038/s41467-026-80780-6</a>Electrocatalytic coupling of carbon dioxide and nitrate offers a sustainable route to urea synthesis. Here, the authors report a pulsed electrochemical carbon capture strategy to enrich carbon dioxide near active sites and coordinate reactive intermediate generation for urea synthesis.",
+    "source": "Nature Communications",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-78750-z",
+    "title": "Author Correction: Inhibition of cytoplasmic EZH2 induces antitumor activity through stabilization of the DLC1 tumor suppressor protein",
+    "link": "https://www.nature.com/articles/s41467-026-78750-z",
+    "authors": [
+      "Brajendra K. Tripathi",
+      "Meghan F. Anderman",
+      "Disha Bhargava",
+      "Luciarita Boccuzzi",
+      "Xiaolan Qian",
+      "Dunrui Wang",
+      "Marian E. Durkin",
+      "Alex G. Papageorge",
+      "Fernando J. de Miguel",
+      "Katerina Politi",
+      "Kylie J. Walters",
+      "James H. Doroshow",
+      "Douglas R. Lowy"
+    ],
+    "summary": "Nature Communications, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-78750-z\">doi:10.1038/s41467-026-78750-z</a>Author Correction: Inhibition of cytoplasmic EZH2 induces antitumor activity through stabilization of the DLC1 tumor suppressor protein",
+    "source": "Nature Communications",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80584-8",
+    "title": "Author Correction: Spectral decoupling regulation through targeted ion migration in electro-optical resonators",
+    "link": "https://www.nature.com/articles/s41467-026-80584-8",
+    "authors": [
+      "Min Li",
+      "Yaowu Li",
+      "Shan Cong",
+      "Jing Zhang",
+      "Huifang Li",
+      "Taoyang Zhang",
+      "Dongmei Hu",
+      "Zhenzhong Yong",
+      "Qingwen Li",
+      "Zhen Wang",
+      "Zhigang Zhao"
+    ],
+    "summary": "Nature Communications, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80584-8\">doi:10.1038/s41467-026-80584-8</a>Author Correction: Spectral decoupling regulation through targeted ion migration in electro-optical resonators",
+    "source": "Nature Communications",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-81061-y",
+    "title": "Author Correction: Towards efficient perturbation for the noncoding genome",
+    "link": "https://www.nature.com/articles/s41467-026-81061-y",
+    "authors": [
+      "Han Zhang",
+      "Shijie Luo",
+      "Xiaofeng Wang",
+      "Liquan Lin",
+      "Ruipu Liang",
+      "Chunge Zhong",
+      "Yunhan Zhang",
+      "Wenchang Zhao",
+      "Zhisong Chen",
+      "Xiaoya Liu",
+      "Yunyan Gao",
+      "Feng Chen",
+      "Ning Sun",
+      "Jialiang Huang",
+      "Teng Fei"
+    ],
+    "summary": "Nature Communications, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-81061-y\">doi:10.1038/s41467-026-81061-y</a>Author Correction: Towards efficient perturbation for the noncoding genome",
+    "source": "Nature Communications",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s43247-026-04300-6",
+    "title": "Long-term marine acoustic and seismic monitoring using distributed acoustic sensing and deep learning",
+    "link": "https://www.nature.com/articles/s43247-026-04300-6",
+    "authors": [
+      "Chun Zhang",
+      "Weiqiang Zhu",
+      "Barbara A. Romanowicz",
+      "Richard M. Allen",
+      "Kenichi Soga",
+      "Yuxin Wu"
+    ],
+    "summary": "Communications Earth &amp; Environment, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04300-6\">doi:10.1038/s43247-026-04300-6</a>Submarine fiber-optic cables enable scalable, high-resolution monitoring of earthquakes, volcanic activity, whale populations, and vessel traffic across the ocean, demonstrated using DASNet to detect and classify over 620,000 signals from nearly four years of DAS recordings.",
+    "source": "Communications Earth & Environment",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s43247-026-04305-1",
+    "title": "Carbon recycling creates hidden mantle reservoirs in hot subduction zones",
+    "link": "https://www.nature.com/articles/s43247-026-04305-1",
+    "authors": [
+      "Esteban Jarquín",
+      "Rui Wang",
+      "Pilar Madrigal",
+      "Yun Zhao"
+    ],
+    "summary": "Communications Earth &amp; Environment, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04305-1\">doi:10.1038/s43247-026-04305-1</a>A substantial fraction of subducted carbon may be retained in the upper mantle beneath back-arc regions, where surviving carbonates generate carbonate-rich melts and mantle heterogeneity, according to calcium, magnesium, and zinc isotope analyzes of Costa Rican lavas.",
+    "source": "Communications Earth & Environment",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s43247-026-04173-9",
+    "title": "Reply to: The Cova Genovesa “bathtub ring” hypothesis does not support mid-Holocene human occupation of Mallorca",
+    "link": "https://www.nature.com/articles/s43247-026-04173-9",
+    "authors": [
+      "Bogdan P. Onac",
+      "Victor J. Polyak",
+      "Jerry X. Mitrovica",
+      "Joaquín Ginés",
+      "Francesc Gràcia",
+      "Joan J. Fornós",
+      "Yemane Asmerom"
+    ],
+    "summary": "Communications Earth &amp; Environment, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04173-9\">doi:10.1038/s43247-026-04173-9</a>Reply to: The Cova Genovesa “bathtub ring” hypothesis does not support mid-Holocene human occupation of Mallorca",
+    "source": "Communications Earth & Environment",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s43247-026-04294-1",
+    "title": "Endurance and preservation of microbial life based on Mars crustal material during space travel",
+    "link": "https://www.nature.com/articles/s43247-026-04294-1",
+    "authors": [
+      "Tetyana Milojevic",
+      "Marie Catherine Sforna",
+      "Denise Kölbl",
+      "Artem Mashchenko",
+      "Frances Westall",
+      "Robert Bruner",
+      "Matthew L. Morgan",
+      "Ilse Letofsky-Papst",
+      "Claudia Mayrhofer",
+      "Harald Fitzek",
+      "Sung Park",
+      "Padraic O’Reilly",
+      "Patrick O’Hara",
+      "Elke Rabbow",
+      "Petra Rettberg",
+      "Hajime Mita",
+      "Akihiko Yamagishi"
+    ],
+    "summary": "Communications Earth &amp; Environment, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04294-1\">doi:10.1038/s43247-026-04294-1</a>The survival and preservation of microbial life under Mars-like conditions is enhanced when microbes exist within minerals and sulfates, according to experiments carried out using genuine Martian material on the International Space Station.",
+    "source": "Communications Earth & Environment",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s43247-026-04174-8",
+    "title": "The Cova Genovesa “bathtub ring” hypothesis does not support mid-Holocene human occupation of Mallorca",
+    "link": "https://www.nature.com/articles/s43247-026-04174-8",
+    "authors": [
+      "Alejandro Valenzuela",
+      "Manuel José Fumás",
+      "Josep Antoni Alcover"
+    ],
+    "summary": "Communications Earth &amp; Environment, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04174-8\">doi:10.1038/s43247-026-04174-8</a>The Cova Genovesa “bathtub ring” hypothesis does not support mid-Holocene human occupation of Mallorca",
+    "source": "Communications Earth & Environment",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s43247-026-04343-9",
+    "title": "Slow onshore reorganization of the Kuroshio Current over three decades",
+    "link": "https://www.nature.com/articles/s43247-026-04343-9",
+    "authors": [
+      "Xu Han",
+      "Shidong Liu",
+      "Jianxin Ni",
+      "Shirui Zhang",
+      "Minzuo Liu",
+      "Lulu Qiao",
+      "Guangxue Li"
+    ],
+    "summary": "Communications Earth &amp; Environment, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04343-9\">doi:10.1038/s43247-026-04343-9</a>The Kuroshio Current near the East China Sea shelf break is undergoing a shoreward reorganization, characterized by an onshore shift of its core, asymmetric velocity changes, and upper-ocean hydrographic restructuring, as revealed by satellite observations and ocean reanalysis from 1993-2022.",
+    "source": "Communications Earth & Environment",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s43247-026-04280-7",
+    "title": "Inherited olivine fabrics in serpentinite mud volcano peridotites from the Mariana forearc and their implications for subduction initiation",
+    "link": "https://www.nature.com/articles/s43247-026-04280-7",
+    "authors": [
+      "Kazuki Matsuyama",
+      "Hikaru Sawada",
+      "Masakazu Fujii",
+      "Junichi Miyazaki",
+      "Masayuki Miyazaki",
+      "Benoit Ildefonse",
+      "Ken Takai",
+      "Katsuyoshi Michibayashi"
+    ],
+    "summary": "Communications Earth &amp; Environment, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04280-7\">doi:10.1038/s43247-026-04280-7</a>Inherited mantle fabrics in Mariana forearc peridotites were preserved and later modified during subduction initiation and early forearc development, according to olivine crystallographic fabric analyses using scanning electron microscope–electron backscatter diffraction.",
+    "source": "Communications Earth & Environment",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012825226004216",
+    "title": "The ichnofossil <em>Phymatoderma</em>: its morphology, behavior, ecology, and evolutionary implications",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012825226004216?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 21 December 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Qing-Yang Xu, Alfred Uchman, Ruo-Ying Fan, Li-Jun Zhang, Yi-Ting Liu, Yi-Ming Gong",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125286",
+    "title": "Compound Heatwave Drought Conditions Amplify Global Fire Activity",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125286?af=R",
+    "authors": [
+      "Mukesh Kumar, \nJohn T. Abatzoglou, \nDmitri A. Kalashnikov, \nMojtaba Sadegh, \nCrystal A. Kolden"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-20",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125162",
+    "title": "Mode Conversion via Evanescent Tunneling for Nonthermal Continuum Radiation",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125162?af=R",
+    "authors": [
+      "Yang Gao, \nZhonglei Gao, \nSi Liu, \nFuliang Xiao, \nYaxiong Zhou, \nLixian Yang, \nWenya Li, \nSai Zhang, \nYuyue Jin, \nPingwu Zhang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-20",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126574",
+    "title": "Record‐Breaking 2026 Early‐Winter Antarctic Peninsula Heatwave Amplified by Eastward‐Shifting Tropical Convection",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126574?af=R",
+    "authors": [
+      "Peiqiang Xu, \nHongjie Fang, \nZizhen Dong, \nLin Wang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-20",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126227",
+    "title": "Baroclinic Annular Mode Modulates Global Atmospheric Rivers and Extreme Precipitation",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126227?af=R",
+    "authors": [
+      "Yuan‐Bing Zhao, \nLei Wang, \nYi Ming"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-20",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124401",
+    "title": "Barrier Vulnerability Following Outwash: A Balance of Overwash and Dune Gap Recovery",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124401?af=R",
+    "authors": [
+      "A. G. Van Blunk, \nK. A. Anarde, \nA. B. Murray, \nL. J. Moore, \nC. R. Sherwood"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-20",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GC013180",
+    "title": "Geodynamic Controls on Magma Storage Depths in the Afar Triple Junction",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GC013180?af=R",
+    "authors": [
+      "Connor McAteer, \nKevin Wong, \nDerek Keir, \nJohn Maclennan"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726008136",
+    "title": "Nickel isotopes in abyssal peridotites from the Gakkel and Southwest Indian ridges: alteration effects and implications for mantle composition",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726008136?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 20 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Yiwen Lv, Shui-Jiong Wang, Pingping Liu",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726007738",
+    "title": "Reply to the comment, Popov",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726007738?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 20 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Intan Chalid, Jan R. Wijbrans, Yang Wu, Simona Ferrando, Sander Hoogendoorn, Leo M. Kriegsman, Klaudia F. Kuiper",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726005715",
+    "title": "Comment on “Evidence for protracted fluid mobility from <sup>40</sup>Ar/<sup>39</sup>Ar stepwise crushing of quartz-rich veins and high-grade rocks” by Chalid et al. (2025)",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726005715?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 20 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Daniil V. Popov",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/doi/10.1130/G55280.1/801698/Synchronous-vertical-and-horizontal-tectonism",
+    "title": "Synchronous vertical and horizontal tectonism shapes the crustal architecture of Neoarchean cratons",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/doi/10.1130/G55280.1/801698/Synchronous-vertical-and-horizontal-tectonism",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\">Neoarchean cratons were commonly assembled by the accretion of multiple terranes (horizontal tectonism), whereas the interiors of granitoid-greenstone terranes are characterized by iconic dome-and-keel deformation patterns formed via gravity-driven vertical tectonism. Understanding how these two tectonic regimes interacted to control the crustal deformation and the development of mineral-endowed, crustal-scale deformation zones provides insights into Neoarchean geodynamics and metallogeny. Here, we conduct novel 3-D numerical modeling of crustal deformation incorporating strain fields from both tectonic regimes. Our results reconstruct the dynamic evolution of dome-and-keel architecture, finite strain accumulation, and shear kinematics within the granitoid-greenstone terranes under synchronous vertical and horizontal tectonism. Elevated Neoarchean thermal conditions further promoted the development of crustal-scale deformation zones throughout granitoid-greenstone terranes. These findings indicate that the interplay between vertical and horizontal tectonism governed the dynamics and evolution of Neoarchean continental crust.</span>",
+    "source": "Geology Advance Access",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/gsabulletin/article/doi/10.1130/B39298.1/801696/Differential-deformation-of-small-scale-strike",
+    "title": "Differential deformation of small-scale strike-slip faults in the Ordos Basin, China",
+    "link": "https://pubs.geoscienceworld.org/gsa/gsabulletin/article/doi/10.1130/B39298.1/801696/Differential-deformation-of-small-scale-strike",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\">Strike-slip faults in the Ordos Basin, China, significantly influence shale oil enrichment. Historically, the structural complexity of this region was underestimated. Extensive, thick loess cover resulted in poor seismic signal-to-noise ratios, leading to an apparently low fault density and a limited understanding of fault distribution. This study addresses these challenges by constructing a transfer-learning dataset of 708 manually interpreted fault labels to train a transfer learning-based Res-UNet convolutional neural network model, which achieved an F1 score of 91.0% on an independent validation profile. These results reveal distinct stratigraphic partitioning of faulting: The Triassic Chang 7 Member is characterized by NW-trending normal faults, whereas the Jurassic–Cretaceous sequences are dominated by NEE-trending strike-slip faults showing pronounced structural inheritance. Conversely, NW-trending strike-slip faults primarily occur within the Cretaceous and younger strata and terminate downward at the top-Jurassic mudstone interface. The NEE-trending faults display complex architectures, including overlapping Y-shaped structures, recording a tectonic inversion from early Mesozoic dextral slip to Cretaceous sinistral slip. In contrast, NW-trending strike-slip faults exhibit simpler, near-vertical structures. Fault damage zone widths exhibit significant heterogeneity, reaching 345 m at intersections. Within the same stratigraphic interval, damage zone width decreases progressively from NW-trending normal faults to NEE-trending and then NW-trending strike-slip faults, and width correlates positively with fault throw. Laser scanning confocal microscopy observations show that light hydrocarbon fractions are preferentially associated with fractures, whereas heavy fractions are predominantly retained in matrix pores. These observations suggest that fault-related fractures facilitate hydrocarbon migration and locally improve reservoir quality.</span>",
+    "source": "GSA Bulletin Advance Access",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag783",
+    "title": "A pH-adaptive hydrogel biosensor array for intelligent wound management",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag783/9263758?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Wound management represents one of the most significant burdens in personal healthcare wherein impaired healing of skin wounds from ambient infection and metabolic disorders poses critical challenges. Clinical practice urgently demands technologies capable of integrated, holistic tracking of the complex wound microenvironment, as indicated by the temporal variation of temperature and pH levels in response to a sequence of inflammation and tissue repair, while a negative pressure is employed for therapeutic wound healing. Herein, we develop a prototypical sensor array comprising 16 self-regulated, biocompatible/degradable silk fibroin hydrogels that contain epidermal growth factors, with each serving as a multifaceted sensing unit that couples ionic thermoelectric and piezoelectric behaviors with pH sensitivity. This allows real-time transformation of local biochemical and physical dynamics of skin wound into pH-responsive temperature/pressure-transduced electrical signals, which enable spatially resolved monitoring of the entire healing status. We reveal that the array device adaptively orchestrates the early-stage alkaline/hyperthermic wounds that activate strong ion-induced electric fields to inhibit infection and promote wound closure, with the later pronounced self-degradation of hydrogels to release growth factors. Our findings establish a self-powered and clinically translatable bioelectronic platform that redefines intelligent wound care.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag785",
+    "title": "From passive salt accommodation to active salt regulation in solar interfacial evaporation",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag785/9263757?rss=1",
+    "authors": [],
+    "summary": "",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag757",
+    "title": "Hydrogen bonds interlocking in zeolitic imidazolate framework for efficient greenhouse gases capture",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag757/9263750?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The global warming caused by greenhouse gas emissions, principally carbon dioxide (CO<sub>2</sub>) and methane (CH<sub>4</sub>), has become a great threat to human survival. Zeolitic imidazolate frameworks (ZIFs) hold great promise in carbon capture, owing to their structural designability and functional porosity. However, imidazolate linkers of ZIFs are prone to rotation and libration, resulting in flexible behavior that suppresses uptake at low partial pressures and limits their utility in greenhouse gas capture. Herein, we report an electrostatic-potential-enabled hydrogen-bond interlocking strategy, conceptually analogous to the ancient Chinese concept of interlocked iron chains, for constructing TYUT-7. Introducing highly electronegative F atoms into the linker rotors drives H···F hydrogen-bonding interactions between neighboring linkers, which propagate throughout the framework to establish a stable interlocking network. TYUT-7 exhibits enhanced low-pressure CO<sub>2</sub> and CH<sub>4</sub> adsorption capacities, achieving over 300% and 700% increases over its parent framework ZIF-7, respectively, together with record-high ideal adsorbed solution theory (IAST) selectivities for CO<sub>2</sub>/N<sub>2</sub> (&gt;550) and CH<sub>4</sub>/N<sub>2</sub> (&gt;12) among reported ZIFs. Single-crystal X-ray diffraction, in situ PXRD, and computational simulations demonstrate that hydrogen-bond interlocking regulates framework flexibility and gas adsorption performance. Dynamic breakthrough experiments show over 4-fold longer separation times for both CO<sub>2</sub>/N<sub>2</sub> and CH<sub>4</sub>/N<sub>2</sub> mixtures, enabling efficient greenhouse-gas capture.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag784",
+    "title": "Efficient storage and packing of nitric oxide within a robust metal-organic framework",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag784/9263745?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Nitric oxide (NO) is an essential signalling molecule in mammalian physiology, and sorbents that deliver NO can promote new medical therapies. We report a pore-forced dimerisation strategy to promote reversible physisorption of NO in a robust framework. At 298 K and 1.0 bar, MFM-520 shows an unusually high NO uptake of 6.4 mmol g<sup>−1</sup> (<span style=\"font-style: italic;\">cf</span>. 4.3 mmol g<sup>−1</sup> for N<sub>2</sub> at 77 K), and an exceptional NO packing density of 1.32 g cm<sup>−3</sup>, comparable to that of solid NO (1.46 g cm<sup>−3</sup> at 98 K). <span style=\"font-style: italic;\">In situ</span> synchrotron X-ray diffraction, inelastic neutron scattering, and infrared microspectroscopy, coupled with modelling, confirm dimerisation of NO within MFM-520. The reversible dissociation of physisorbed (NO)<sub>2</sub> dimers affords a controllable delivery pathway for medical applications, distinct from systems that chemisorb NO. Thus, (NO)<sub>2</sub>@MFM-520 suppresses the proliferation of bacteria and fungi as a function of time and dose, boosting the development of future medical therapies.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag778",
+    "title": "Chirality of ferroelectric vortex tubes engineered by delocalized axial polarization",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag778/9263737?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Polar topologies hold great promise for future nanoelectronics. However, the three-dimensional (3D) internal organization of extended ferroelectric vortex tubes, particularly the polarization component along the vortex axis remains unresolved, hindering the understanding of topology-enabled properties and device development. Here, using ferroelectric vortices as a model system, we reconstruct 48 920 individual atoms with sub-0.3 Å precision and map their 3D polar displacements. By optimizing atomic electron tomography to recover both axial and radial structural information, we find that, contrary to classical core-confined models, the axial polarization is spatially heterogeneous and extends across both the vortex core and periphery. This delocalized distribution separates the continuous tubular vorticity from the fragmented helicity density, while incomplete cancellation of positive and negative contributions leaves a finite net helicity. We further reveal component-selective electromechanical correlations: the in-plane vorticity <span style=\"font-style: italic;\">ωz</span> strongly correlates with the lattice rotation <span style=\"font-style: italic;\">θxy</span>, whereas the axial polar modulation shows weak local associations with the measured strains. This separation suggests a possible route to modulate chirality through axial-polarization redistribution while preserving the lattice-coupled rotational backbone. Our findings redefine the 3D structural picture of polar vortices and establish a basis for chirality-controlled nanoelectronics.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag780",
+    "title": "Data risk governance: interventions reshape subsequent governance priorities",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag780/9260911?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\">This Perspective argues that each intervention in data risk governance shifts the next priority to where further harm can still be prevented, not necessarily where harm is visible.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/s41467-026-80482-z",
     "title": "Human adaptation to climate change drives increased pathogen spillover risk",
     "link": "https://www.nature.com/articles/s41467-026-80482-z",
