@@ -1,5 +1,533 @@
 [
   {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007247",
+    "title": "Continental crust rheology control on orogenic growth: new insights from 2D numerical modelling",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007247?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): Nuno Rodrigues, Filipe M. Rosas, Nicolas Riel, Jaime Almeida, Afonso Gomes, Boris Kaus, João C. Duarte",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007326",
+    "title": "Transient ultrahigh-temperature metamorphism in the early Precambrian revealed by garnet-zircon diffusion chronometry",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007326?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): Yi Zou, Xu Chu, Thorsten A. Markmann, Benjamin L. Hess, Lei Zhao, Jinghui Guo, Mingguo Zhai",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007399",
+    "title": "Seafloor alteration sequesters marine mercury in the lower oceanic crust: Insights from mercury isotopes in IODP Hole U1309D, Atlantis Massif",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007399?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): Di Chen, Runsheng Yin, Yi-Xiang Chen, Haiyong Li, Zhendong Tian, Anbo Luo, Ruizhong Hu",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X2600720X",
+    "title": "Topographic disequilibrium in a post-collisional orogen: Drainage reorganization of the northern Hsuehshan Range, Taiwan",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X2600720X?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): Cheng-Hung Chen, J. Bruce H. Shyu, Chia-Yu Chen, Sean D. Willett",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007351",
+    "title": "Multiscale gravity decomposition reveals an inherited SPA–highland transition beneath the apollo basin",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007351?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): Shibo Wen, Yongzhi Wang, Jianzhong Liu, Kai Zhu, Danhong Lei, Man Ren",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007338",
+    "title": "<em>In situ</em> 4D experiments track crystal shape evolution during clinopyroxene dissolution: Implications for crystal mush remobilisation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007338?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): Fabio Arzilli, Margherita Polacci, Giuseppe La Spina, Emily C. Bamber, Danilo Di Genova, Mónica Ágreda-López, Maurizio Petrelli, Silvio Mollo, Richard A. Brooker, Rafael Torres-Orozco, Barbara Bonechi, Gustavo Pinzon, Edward W. Llewellin, Margaret E. Hartley, David A. Neave, Alessandro Musu, Thomas Griffiths, Nolwenn Le Gall, Robert Atwood, Peter D. Lee",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007430",
+    "title": "Editorial Board",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007430?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 15 February 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 700Author(s):",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL128239",
+    "title": "Low‐Latitude Anomalous VHF Radar Echoes Traced as Ground/Sea Scatters Under Intense Es Activity and the Retrieved Es Vertical Morphology",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL128239?af=R",
+    "authors": [
+      "Wenjie Sun, \nGuozhu Li, \nYuichi Otsuka, \nTatsuhiro Yokoyama, \nGuofeng Dai, \nHaiyong Xie, \nLianhuan Hu, \nBiqiang Zhao, \nJianfei Liu, \nXiukuan Zhao, \nYi Li, \nBaiqi Ning"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-28",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126384",
+    "title": "Pushing the Envelope: Rossby Wave Packets Slow Down and Amplify During the Onset of Most Severe U.S. Heatwaves",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126384?af=R",
+    "authors": [
+      "Valentina Castañeda, \nLei Wang, \nYuan‐Bing Zhao"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-28",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL127009",
+    "title": "Temperature‐Enhanced Slip Strengthening of Chlorite‐Rich Faults Under Hydrothermal Conditions",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127009?af=R",
+    "authors": [
+      "Weifeng Qin, \nLu Yao, \nWei Feng, \nJianye Chen, \nShengli Ma"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126261",
+    "title": "Probing Jupiter's Io‐Related S‐Burst Radio Sources With Juno",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126261?af=R",
+    "authors": [
+      "Masafumi Imai, \nWilliam S. Kurth, \nChris W. Piker, \nScott J. Bolton, \nJohn E. P. Connerney"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125886",
+    "title": "Topology‐Aware Correction of Phase Ambiguity Errors in SWOT Inland Water Elevations: Insights From the Three Gorges Reservoir",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125886?af=R",
+    "authors": [
+      "Yue Xu, \nGuoqiang Tang, \nBaojian Liu, \nTing Ye, \nFrédéric Frappart, \nHong Yang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126858",
+    "title": "The Global Color Space of Inland Waters",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126858?af=R",
+    "authors": [
+      "Jingning Lv, \nXianghan Sun, \nR. Iestyn Woolway, \nYan Zheng, \nLian Feng"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL127309",
+    "title": "Seismic Evidence for Extensive Deep Mantle Serpentinization of the Semail Ophiolite Belt: Implications for Obduction",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127309?af=R",
+    "authors": [
+      "M. Ismaiel, \nM. Rishal"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126018",
+    "title": "The Role of Magnetic Mineralogy and Domain State in Lunar Crustal Magnetism",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126018?af=R",
+    "authors": [
+      "Sonia M. Tikoo"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125854",
+    "title": "Evaluating the Eastern Equatorial Pacific as a Source or Sink for Atmospheric pCO2 Over the Last 25 kyr",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125854?af=R",
+    "authors": [
+      "Lenzie G. Ward, \nMatthew W. Schmidt, \nJennifer E. Hertzberg, \nFranco Marcantonio"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126418",
+    "title": "Connecting Microscopic Particle Dynamics and Macroscopic Energy Conversion in Mirror Instability",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126418?af=R",
+    "authors": [
+      "Yifan Wu, \nXudong Guo, \nJinsong Zhao, \nXin Tao"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126779",
+    "title": "Convective Initiation Relative to Precipitation Features: Terrain Dependence and Environmental Contrasts Over Northern China",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126779?af=R",
+    "authors": [
+      "Jiaxin Zhang, \nLili Wang, \nYi Huang, \nBo Hu, \nXin Lv, \nTingting Li, \nJinyuan Xin"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL127265",
+    "title": "The Relation of ENSO With Global Surface Temperature",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127265?af=R",
+    "authors": [
+      "Michael K. Tippett, \nEmily J. Becker"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125272",
+    "title": "Source Process of the 2026 Mw 7.5 Off‐Iwate Earthquake, Japan: Implications for Accelerated Re‐Rupture of a Recurrent Interplate Asperity Following the 2011 Tohoku Earthquake",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125272?af=R",
+    "authors": [
+      "Hisahiko Kubo"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126516",
+    "title": "Distribution of the Basal Conditions at Lake Vostok, Antarctica, From Radar Statistical Reflectometry",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126516?af=R",
+    "authors": [
+      "C. Grima, \nK. M. Soderlund, \nJ. S. Greenbaum, \nB. E. Schmidt, \nD. A. Young, \nD. D. Blankenship"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-26",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124592",
+    "title": "Estimation of Downwelling Surface Longwave Radiation Under Overlapping Cloud Conditions From Satellite Radiometric Observations",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124592?af=R",
+    "authors": [
+      "Chen Lin, \nZhonghui Tan, \nWeihua Ai, \nChuanfeng Zhao"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-26",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126471",
+    "title": "Nocturnal Eastward Shift and Vertical Restructuring of Latent Heating Across the Tibetan Plateau–Sichuan Basin Transition",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126471?af=R",
+    "authors": [
+      "Yan Zhou, \nRui Li, \nRenjun Zhou, \nChen Huang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-26",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126825",
+    "title": "Impact of Channel‐Spanning Log on the Transport of Microplastics in the Hyporheic Zone",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126825?af=R",
+    "authors": [
+      "S. H. Huang, \nE. Zadehali, \nJ. Q. Yang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-26",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126661",
+    "title": "Diurnal Asymmetry in the Apparent Dew‐Point Scaling of Hourly Precipitation Extremes Over Northern Hemisphere Land in ERA5",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126661?af=R",
+    "authors": [
+      "Guoquan Cheng, \nZhengrong Liu, \nShushi Peng"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-26",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2025GL118652",
+    "title": "Hawaiian Volcanic Rift Zone Pit Craters: An Origin From Gas‐Rich Dike‐Tip Collapse",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GL118652?af=R",
+    "authors": [
+      "James W. Head, \nLionel Wilson"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-26",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126450",
+    "title": "On the Observability of Afterslip Acceleration Phase Following Large Earthquakes",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126450?af=R",
+    "authors": [
+      "Yuji Itoh, \nCédric Twardzik, \nMathilde Vergnolle, \nLouise Maubant"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-25",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125017",
+    "title": "Investigating Inductive Biases for Machine Learning Emulation of Sudden Stratospheric Warmings in Idealized Isca Simulations",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125017?af=R",
+    "authors": [
+      "O. B. Lassen, \nS. Driscoll, \nS. I. Thomson, \nS. Schemm, \nF. C. Pereira"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-25",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL127822",
+    "title": "Multi‐Objective Surrogate‐Assisted Optimization of Heterogeneous Desert Photovoltaic Arrays",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127822?af=R",
+    "authors": [
+      "Yang Zhang, \nJiaqi Dai, \nYong Chen, \nMenglei Li, \nKaiyuan Guan, \nPenghua Guo, \nYuanwei Lin"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126260",
+    "title": "Transient Mechanisms of the Interhemispheric Thermal Contrast in an Earth System Model",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126260?af=R",
+    "authors": [
+      "Feiyu Huang, \nChengfei He, \nYishuai Jin"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL127643",
+    "title": "Late Oligocene Integration of the Evolving Yangtze River Across the Three Gorges Driven by Topographic Growth of Eastern Tibet",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127643?af=R",
+    "authors": [
+      "Xin‐Chang Zhang, \nYu‐Ming Wang, \nPeter D. Clift, \nHong‐Yan Li"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "10.1029/grl.73856",
+    "title": "Issue Information",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/grl.73856?af=R",
+    "authors": [
+      null
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GC013316",
+    "title": "Cold CO2 Degassing Beyond Geothermal Fields: A Major Component of Non‐Volcanic Deep Carbon Release in the Northern Apennine Back‐Arc",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GC013316?af=R",
+    "authors": [
+      "A. Rielli, \nA. Dini, \nC. Boschi, \nA. Caracausi, \nM. Lelli, \nA. Berton, \nB. Raco, \nI. Baneschi"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726008343",
+    "title": "The influence of compositional changes in pyrite and carbonaceous matter on element release from carbonaceous sedimentary rocks during prograde metamorphism",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726008343?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 26 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Nelson Román, Daniel D. Gregory, Nathan R. Cleven, James J. Ryan, Patrick Sack",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726008355",
+    "title": "Progressive thermodynamic stabilization of marine dissolved organic matter",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726008355?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 26 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Zhenwei Yan, Yu Xin, Ruanhong Cai, Yuanbi Yi, Andrew J. Tanentzap, James Stegen, Ding He",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726008306",
+    "title": "Zinc isotopic signatures of sequentially extracted phases in methane-derived authigenic carbonates: implications for paleoenvironmental reconstruction",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726008306?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 24 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Xuewan Wu, Xudong Wang, Qiqi Chen, Tongzhi Lu, Zice Jia, Wei Zhang, Yiming Luo, Zhifeng Wan",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726008318",
+    "title": "Aromatic organic matter in samples of asteroid (101955) Bennu returned by OSIRIS-Rex",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726008318?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 24 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): S.J. Clemett, K.L. Thomas Keprta, A. Nguyen, L. Le, L.P. Keller, Z. Rahman, R. Harrington, R.S. Jakubek, D.P. Glavin, J.P. Dworkin, H.C. Connolly, D.S. Lauretta",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag797",
+    "title": "Large protected landscapes mitigate local extinction of mammals induced by human pressure in China over the past six decades",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag797/9286788?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Biodiversity is rapidly declining worldwide, with large to medium-sized mammals being particularly vulnerable. Protected areas (PAs) are the cornerstone of biodiversity conservation, yet questions remain regarding their optimal size and connectivity to prevent local extinctions due to the lack of reliable data on species extinctions within PAs. In this study, we compiled a comprehensive camera trap dataset to assess the status of large to medium-sized mammals in 135 PAs across China, and compared current species presence to a 1960s baseline. We found pervasive defaunation within PAs, with an average of 58.7% species loss, especially among carnivores, over the past 60 years, when China had experienced rapid population and economic growth. Loss of natural land and forests in and around the PAs was associated with increased defaunation, while placing large tracts of land under protection and strengthening management of PAs could mitigate species loss. Notably, PAs exceeding 800 km<sup>2</sup>, either individually or through connected networks, were associated with significantly lower risk of local extinction of these mammals. These findings highlight the critical role of size and connectivity in PA design and underscore the importance of expanded, well-managed PAs in achieving global conservation goals to ensure the long-term persistence of mammals and overall biodiversity.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-28",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag759",
+    "title": "Wafer-scale 2D MoS2 degenerate semiconductor for perfect ohmic contact",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag759/9286785?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The exploitation of degenerate silicon (Si) has been pivotal to eliminating Schottky barriers in complementary metal oxide semiconductor (CMOS) technology. However, synthesizing degenerate two-dimensional (2D) semiconductors while preserving their crystalline integrity remains challenging, as conventional ion implantation can damage layered crystal lattices. Here we report a wafer-scale chemical vapor deposition strategy for synthesizing degenerate molybdenum disulfide (MoS<sub>2</sub>) by combining dual active monomer precursors with spatial confinement engineering. The resulting films exhibit a doping concentration of ∼10%, a carrier concentration of 4.69 × 10<sup>12</sup> cm<sup>−2</sup>, and excellent crystalline quality and wafer-scale uniformity. Field-effect transistors employing degenerate MoS<sub>2</sub> contact electrodes achieve an on/off ratio of ∼10<sup>8</sup>, a field-effect mobility of 184 cm<sup>2</sup> V<sup>−1</sup> s<sup>−1</sup>, a subthreshold swing of 62 mV dec<sup>−1</sup>, zero Schottky barrier height, and a contact resistance of only 81 Ω μm. This work establishes degenerate MoS<sub>2</sub> as a scalable contact material for high-performance 2D electronics and provides a foundation for further development toward CMOS-compatible integration of layered semiconductors.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-28",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag791",
+    "title": "All-electrically programmable nonlinear spoof plasmonics",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag791/9286784?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Fixed physical architectures limit conventional nonlinear devices to a single function. Although programmable nonlinear photonics offers a promising solution, practical applications are constrained by bulky external modulators and second-scale switching latencies. Here, we report an all-electrically programmable nonlinear spoof surface plasmon polariton (SSPP) platform with programmable spatial capacitance gradients, enabling spatially programmable second-order nonlinearity. We leverage transformation optics (TO) to map geometric transformations onto programmable capacitance gradients, using spatial degrees of freedom to control the phase evolution of interacting nonlinear modes and provide distributed phase compensation. Based on optimized gradients, the platform supports three second-harmonic generation (SHG) modes switchable on demand at the microsecond scale: maximum conversion efficiency (2.93%), maximum bandwidth (1.56 GHz, 4.6-fold enhancement), and a synergistic optimum (1.32 GHz bandwidth and 2.69% efficiency). This strategy is extendable to other nonlinear processes and supports customized nonlinear functionalities, highlighting its potential for rapidly reconfigurable and multifunctional integrated nonlinear systems.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-28",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag794",
+    "title": "A superconducting quantum controller at millikelvin temperatures achieving 99.9% average single-qubit Clifford fidelity",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag794/9286573?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The development of large-scale superconducting quantum computing requires efficient in-situ control methods that allow high-fidelity operations at millikelvin temperatures. Superconducting circuits based on Josephson junctions offer a promising solution due to their high speed, low power dissipation, and cryogenic nature. Here, we report a superconducting quantum controller that enables direct chip-to-chip interconnection with qubits at cryogenic temperatures and high-fidelity, all-digital manipulation. Benefiting from the effective suppression of phonon-mediated and photon-assisted quasiparticle poisoning as well as leakage to higher qubit levels, the controller achieves an average single-qubit Clifford fidelity of 99.9%. It exhibits leakage to high energy levels on the order of 10<sup>-4</sup>, and an estimated average gate operation energy of 0.121 fJ, demonstrating the potential to resolve the control bottleneck in superconducting quantum computing.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-26",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag798",
+    "title": "ISG-positive hepatocytes regulate the liver clock during arousal from torpor",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag798/9286304?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Mammalian hibernation is a remarkable physiological adaptation with broad biomedical applications, characterized by repeated torpor-arousal cycles. However, the regulatory mechanisms underlying periodic arousals remain elusive. Here, we employed hibernating bats as a model to dissect the molecular dynamics underlying the torpor-to-arousal transition. Strikingly, we identified a previously uncharacterized hepatocyte subset with intrinsic interferon-stimulated gene (ISG) expression, which expands during arousal and displays distinct clock gene dynamics. ISG⁺ hepatocytes are conserved across mammalian species, and their ablation in mice impaired hepatic rhythmicity and glucose homeostasis. Moreover, ISG⁺ hepatocytes transiently secrete PRSS12 upon arousal, which interacts with PARD3 on neighboring cells to modulate circadian programs. Notably, ISG⁺ hepatocytes retain a primed chromatin state at the <span style=\"font-style: italic;\">PRSS12</span> locus during torpor, with enrichment of stress- and nutrient-responsive motifs. Together, these findings suggest ISG⁺ hepatocytes as a cellular regulator that couples energy stress sensing to rhythmic restoration, potentially supporting hepatic adaptation during arousal from torpor.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-26",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag799",
+    "title": "Thermally Coupled Mott Spiking Neuron for Spatiotemporal Image Processing",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag799/9286298?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Bio-inspired neuromorphic computing systems are considered promising for achieving efficient edge computing, and the intrinsic dynamic characteristics of memristors enable effective emulation of biological neurons. A key design question is how to organize local electrothermal interactions between Mott memristors into computational kernels for efficient neuromorphic computing. This work reports computing kernels based on the thermal coupling of Mott memristors and neuromorphic computing systems composed of these kernels. Epitaxially grown vanadium oxide devices exhibiting thermal coupling were fabricated, and a compact model describing the heat transfer process between devices was established. Utilizing these devices, thermally coupled neurons were designed, and their thermal coupling strength and modulation were quantitatively characterized through experiments, demonstrating synchronization and inhibition behaviors. Computing kernels based on thermally coupled neurons were proposed for efficient edge detection and image classification applications. This work systematically investigates the thermal coupling characteristics of Mott memristors and connects inter-device thermal dynamics with local computational kernels for image processing, thereby facilitating efficient neuromorphic computing.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-26",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag719",
+    "title": "Correction to: Lifespan development of EEG alpha and aperiodic component sources is shaped by the connectome and axonal delays",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag719/9286225?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\">National Key Research and Development Program10.13039/5011000121662024YFE0215100Brain Science and Brain-Inspired Intelligence Technology National Science and Technology Major Project2022ZD0208500National Natural Science Foundation of China10.13039/501100001809W2411084Sichuan Provincial Science and Technology Project2024JDHJ0064Key Research and Development Projects of the Science and Technology Department of Chengdu2024-YF08-00072-GXChengdu Science and Technology Bureau Program2022-GH02-00042-HZUniversity of Electronic Science and Technology of China10.13039/501100005408Y0301902610100201European Union10.13039/501100000780101147319101137289Agence Nationale de la Recherche10.13039/501100001665ANR-22-PESN-0012</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-26",
+    "sent": true
+  },
+  {
+    "id": "10.1029/tect.70201",
+    "title": "Issue Information",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/tect.70201?af=R",
+    "authors": [
+      null
+    ],
+    "summary": "Tectonics, Volume 46, Issue 1, January 2027.",
+    "source": "Wiley: Tectonics: Table of Contents",
+    "date": "2026-12-28",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026TC009408",
+    "title": "Episodic Thrusting and Extension‐Controlled Exhumation of the Higher Himalayan Crystalline in the Bhagirathi Valley, NW Himalaya",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026TC009408?af=R",
+    "authors": [
+      "Sanjeeb Behera, \nRabindra Kumar Patel, \nVikas Adlakha, \nRamesh Chandra Patel"
+    ],
+    "summary": "Tectonics, Volume 46, Issue 1, January 2027.",
+    "source": "Wiley: Tectonics: Table of Contents",
+    "date": "2026-12-28",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026TC009590",
+    "title": "Inherited Normal Faults and Detachment‐Level Transitions in the West‐Central Taiwan Fold‐and‐Thrust Belt",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026TC009590?af=R",
+    "authors": [
+      "C.‐W. Chang, \nW.‐J. Huang, \nT.‐C. Huang"
+    ],
+    "summary": "Tectonics, Volume 46, Issue 1, January 2027.",
+    "source": "Wiley: Tectonics: Table of Contents",
+    "date": "2026-12-28",
+    "sent": true
+  },
+  {
     "id": "https://www.science.org/doi/abs/10.1126/science.aek9760?af=R",
     "title": "A bestiary of our new familiars",
     "link": "https://www.science.org/doi/abs/10.1126/science.aek9760?af=R",
