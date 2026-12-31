@@ -1,5 +1,93 @@
 [
   {
+    "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2626042124?af=R",
+    "title": "Self-amplifying transport–structure feedback in evolving porous media",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2626042124?af=R",
+    "authors": [
+      "Mohammad NooraiepourMohammad MasoudiNima ShokriHelge Hellevangahttps://ror.org/01xtthb56Environmental Geosciences, Department of Geosciences, University of Oslo, Blindern, Oslo 0316, Norwaybhttps://ror.org/0422tvz87Applied Geoscience, SINTEF Industry, Trondheim 7465, Norwaychttps://ror.org/04bs1pb34Institute of Geo-Hydroinformatics, Hamburg University of Technology, 21073 Hamburg, GermanydUnited Nations University Hub on Engineering to Face Climate Change at the Hamburg University of Technology, United Nations University Institute for Water, Environment and Health, 21073 Hamburg, Germany"
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 124, Issue 1, January 2027. <br />SignificanceNatural systems continuously build the structures that subsequently control their own evolution. This feedback is particularly important in porous materials, where growing solids reshape the pore networks through which mass is transported. ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007387",
+    "title": "Oscillatory paleoredox conditions in early Paleozoic oceans",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007387?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): Y. Datu Adiatma, Anders Lindskog, Mackenzie S. Fravel, Josh T. Crissey, Merid Schwartz, Gary A. White, Per Ahlberg, Rachel E.B. Reid, Timothy W. Lyons, Nevin P. Kozik, Benjamin C. Gill, Jeremy D. Owens, Seth A. Young",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-31",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125726",
+    "title": "Decoupling Driving Features and Air–Sea Interactions in Large AI‐Based Weather Models",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125726?af=R",
+    "authors": [
+      "Longhao Wang, \nYongqiang Zhang, \nXuanze Zhang, \nZixuan Tang, \nXian Wang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126912",
+    "title": "Changes in the Seasonal Migration of Atlantic Intertropical Convergence Zone Under Global Warming",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126912?af=R",
+    "authors": [
+      "Yunqi Huang, \nLu Dong, \nFengfei Song, \nShichu Liu"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL122094",
+    "title": "Marine Cold Air Outbreaks Along the Gulf Stream and Kuroshio Current in a Warmer Climate",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122094?af=R",
+    "authors": [
+      "Nina Fieldhouse, \nFranziska Schnyder, \nJacopo Riboldi"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag803",
+    "title": "An all-ionic neuromorphic afferent nerve for event-driven bio-signal interfacing",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag803/9302869?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Biological somatosensory systems seamlessly integrate mechanoreception, signal transmission, and synaptic integration through event-driven ionic signaling, enabling hierarchical processing with minimal energy consumption. Replicating such a sensorimotor pathway in artificial systems remains challenging. Here we report an artificial ionic afferent nerve (AIAN) that enables hierarchical, event-driven processing for bio-signal interfacing. The AIAN consists of a cascade of three iontronic modules that are activated only upon mechanical stimulation. External pressure or friction triggers interfacial ionic transport across a p–n junction, generating ionic signals that are relayed via electrical double-layer charging with a transmission efficiency of up to 99.8%, and directly drive downstream synaptic integration. Mechanically induced ionic currents simultaneously power signal propagation and computation, eliminating the need for continuous external energy input. Direct interfacing with the rat sciatic nerve establishes an artificial afferent pathway that converts tactile stimuli into frequency-modulated muscle responses, with electromyography (EMG) showing a 6.7-fold difference in event rate between recordings with and without the synapse in one rat at 1 Hz. This all-ionic neuromorphic platform provides a pathway toward biointegrated prosthetic systems and embodied intelligence.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-30",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag805",
+    "title": "Two conserved gustatory receptors expressed in the digitiform sensilla of maxillary palps underpin CO2 attraction or avoidance in caterpillars",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag805/9302867?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Caterpillars detect environmental CO<sub>2</sub>, but the underlying mechanisms and ecological implications remain poorly understood. We examined behavioral responses of seven moth species to CO<sub>2</sub>. Concealed feeders (e.g., <span style=\"font-style: italic;\">Helicoverpa armigera</span>) were attracted, whereas exposed feeders (e.g., <span style=\"font-style: italic;\">Plutella xylostella</span>) were repelled. Electrophysiology and laser ablation results showed digitiform sensilla on the maxillary palps were the primary CO<sub>2</sub>-sensing structures. CRISPR/Cas9 knockout of candidate receptor genes revealed that two gustatory receptors from phylogenetic clades 1 and 3 collectively mediated CO<sub>2</sub> detection. Behavioral assays demonstrated that CO<sub>2</sub> is an important olfactory cue that facilitates concealed feeding of <span style=\"font-style: italic;\">H. armigera</span> larvae and exposed feeding of <span style=\"font-style: italic;\">P. xylostella</span> larvae. Our findings reveal that a conserved CO<sub>2</sub>-sensing mechanism in the maxillary palps underpins divergent attraction and avoidance behaviors, helping caterpillars adapt to distinct ecological niches. This work advances our understanding of insect–plant interactions and provides molecular targets for sustainable pest management.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-30",
+    "sent": true
+  },
+  {
+    "id": "http://doi.org/10.1093/nsr/nwag800",
+    "title": "Glucose-responsive protamine insulin",
+    "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag800/9302866?rss=1",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The clinical translation of glucose-responsive insulin is substantially hampered by polymeric carriers’ biocompatibility and heterogeneous chemical structures. Here, for the first time, we synthesized three glucose-responsive polymeric carriers named protamine-<span style=\"font-style: italic;\">m</span>FPBA (<span style=\"font-style: italic;\">m</span> indicates the length of peptides) from protamine <span style=\"font-style: italic;\">via</span> sequential conjugation of oligo-lysine peptides and modification with 4-carboxy-3-fluorophenylboronic acid (FPBA). Each protamine-<span style=\"font-style: italic;\">m</span>FPBA has a well-defined chemical structure and molecular weight. Simple mixing of protamine-<span style=\"font-style: italic;\">m</span>FPBA with recombinant human insulin can yield stable insulin complexes with high insulin-loading efficiency and content. Among them, P<sub>3</sub>-insulin and 2P<sub>3</sub>-insulin are prepared from protamine-3FPBA and insulin at mass ratios of 1:1 and 2:1, respectively. <span style=\"font-style: italic;\">In vitro</span>, when glucose concentrations rise from 0 mg/dL to 50 mg/dL (severe hypoglycemia), P<sub>3</sub>-insulin and 2P<sub>3</sub>-insulin exhibit 22- and 6-fold increases in insulin release rates, respectively, which are critical for substantially mitigating hypoglycemia risk. When concentrations further increase from 50 mg/dL to 400 mg/dL (severe hyperglycemia), P<sub>3</sub>-insulin and 2P<sub>3</sub>-insulin further achieve 5- and 14-fold increases in insulin release rates, respectively, essential for inhibiting postprandial blood glucose peaks. In chemically induced type 1 diabetic mice and minipigs, 2P<sub>3</sub>-insulin extends normoglycemia duration by 7- and 2-fold, respectively, compared to the clinical benchmark protamine-neutralized insulin, while completely preventing hypoglycemia at all tested doses. Of note, the carrier shows complete subcutaneous clearance with minimal local irritation, underscoring its high biocompatibility and strong clinical potential.</span>",
+    "source": "National Science Review Advance Access",
+    "date": "2026-12-30",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/s41467-026-80809-w",
     "title": "Cell-autonomous immunity targets mitochondria in moyamoya disease",
     "link": "https://www.nature.com/articles/s41467-026-80809-w",
